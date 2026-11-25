@@ -152,7 +152,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 4,
-    "sample_title": "GetMe 32-Inch Full HD Gaming Monitor with 100Hz",
+    "sample_title": "Acer Aspire Lite 15.6-Inch i3 Productivity Laptop",
     "vertical_hint": "Fashion"
   },
   {
@@ -182,7 +182,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Women&#8217;s Hippie Clothing Wholesale – 100% Cotton Handmade in Nepal",
+    "sample_title": "Thai Fisherman Yoga Trouser Wholesale | Made in Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -476,8 +476,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "Dell Latitude 7350 2-in-1 (Intel® Core™ Ultra 5 135U Processor | 16GB RAM | 512GB SSD | Intel® Graphics | Backlit Keyboard | 13.3&#8243; QHD+ Touch x360 Display | Intel® Evo™ Edition | Intel vPro®)",
+    "variants_with_compare_at": 3,
+    "sample_title": "Lenovo LOQ 15AHP10 (AMD Ryzen™ 7 250 Series 2 Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 5050 8GB Graphics | 15.6&#8243; FHD 144Hz IPS Display | 1 Year Warranty)",
     "vertical_hint": "Electronics"
   },
   {
@@ -563,6 +563,21 @@
     "variants_with_compare_at": 19,
     "sample_title": "Kantha Reversible  Boho Bralette",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "kinaun.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://www.kinaun.com/",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "R.O.M. Knee Brace 22&#8221;/ 56cm",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "kobieu.com",
@@ -672,6 +687,21 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maayus.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: JSONDecodeError"
+    ],
+    "final_url": "https://www.maayus.com/",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Baby Casual Lace-Up Sneakers",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "makaluetraders.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -706,16 +736,17 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://maxnepal.com.np",
     "ldjson_types": [
       "ElectronicsStore"
     ],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Acer Aspire Lite 15 | AMD Ryzen 7 7730U | 8GB RAM | 512GB SSD | 15.6-inch FHD Display | 1 Years Warranty",
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
     "vertical_hint": "Electronics"
   },
   {
@@ -737,13 +768,28 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://megashopnepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 3,
+    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mheecha.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://mheecha.com",
+    "final_url": "https://www.mheecha.com/",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
@@ -927,7 +973,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Sporty Purple Orange Sunglass",
+    "sample_title": "Kids Orange Sporty Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -1070,9 +1116,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 20,
-    "variants_with_compare_at": 20,
-    "sample_title": "Brown Mul Chanderi Anarkali Suit Set with Embroidered Dupatta",
+    "sample_variants": 36,
+    "variants_with_compare_at": 28,
+    "sample_title": "Pistachio Green Silk Blend Floral Printed Straight Kurta Set with Dupatta",
     "vertical_hint": "Fashion"
   },
   {
@@ -1080,12 +1126,11 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: TimeoutError",
-      "wc-store-api: HTTPError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://shadesout.com",
     "ldjson_types": [],
-    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 3,
     "sample_title": "Oakley Splice Sunglasses in Nepal",
@@ -1183,7 +1228,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Kalachakra Mandala Singing Bowl – 10-Inch Himalayan",
+    "sample_title": "Black Traditional Daura Suruwal for Men | LOPHO",
     "vertical_hint": "Fashion"
   },
   {
@@ -1220,7 +1265,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Blue Dial Leather Strap Concealed Automatic Watch for Men",
+    "sample_title": "Titan Workwear Champagne Dial Rose Gold Metal Strap Analog Watch For Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1254,6 +1299,17 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "tsarmoire.com",
+    "tier": "1",
+    "platform": "shopify",
+    "notes": [],
+    "sample_products": 150,
+    "sample_variants": 536,
+    "variants_with_compare_at": 49,
+    "sample_title": null,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "tshirtnepal.com.np",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -1274,9 +1330,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 158,
-    "variants_with_compare_at": 158,
-    "sample_title": "Men's Warm Velvet Silk Pajamas Set",
+    "sample_variants": 43,
+    "variants_with_compare_at": 43,
+    "sample_title": "Womens Woolen Plaid Newsboy Beret Cap",
     "vertical_hint": "Fashion"
   },
   {
@@ -1284,14 +1340,14 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: TimeoutError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://www.ufonepal.com/",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Unisex Cardigan",
+    "sample_title": "Knitted Henley Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -1379,25 +1435,11 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "beautyhubnepal.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://beautyhubnepal.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "beautynpl.com",
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
+      "products.json: TimeoutError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -1412,7 +1454,7 @@
     "platform": "nuxt/vue",
     "notes": [
       "products.json: JSONDecodeError",
-      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://chasmahub.com",
@@ -1703,6 +1745,36 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "kbeautynp.com",
+    "tier": "2",
+    "platform": "next.js",
+    "notes": [
+      "products.json: TimeoutError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://kbeautynp.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "khudra.com.np",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.khudra.com.np/",
+    "ldjson_types": [
+      "WebSite"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "koreanbeautypoint.com",
     "tier": "2",
     "platform": null,
@@ -1750,6 +1822,22 @@
     ],
     "price_in_html": true,
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "makuratech.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.makuratech.com/",
+    "ldjson_types": [
+      "Organization "
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "nagmani.com.np",
@@ -1927,20 +2015,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "thekickersnepal.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
-    ],
-    "final_url": "https://www.thekickersnepal.com/",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "thriftko.com",
     "tier": "2",
     "platform": null,
@@ -2058,6 +2132,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "beautyhubnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://beautyhubnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "beautynepalshop.com",
     "tier": "3",
     "platform": "magento",
@@ -2101,7 +2189,7 @@
       "wc-store-api: JSONDecodeError",
       "wc-store-api: JSONDecodeError"
     ],
-    "final_url": "https://bishrom.com/wp-admin/install.php",
+    "final_url": "https://bishrom.com/wp-admin/setup-config.php",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2242,7 +2330,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://dihho.com",
     "ldjson_types": [
@@ -2288,8 +2376,11 @@
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
-    "final_url": "https://estore.com.np",
-    "ldjson_types": [],
+    "final_url": "https://www.estore.com.np/",
+    "ldjson_types": [
+      "Organization",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Electronics"
   },
@@ -2453,22 +2544,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "itti.com.np",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://itti.com.np",
-    "ldjson_types": [
-      "ComputerStore"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "kathmanduclothing.com",
     "tier": "3",
     "platform": null,
@@ -2487,20 +2562,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kinaun.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: TimeoutError",
-      "wc-store-api: TimeoutError",
-      "wc-store-api: TimeoutError"
-    ],
-    "final_url": "https://www.kinaun.com/",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "lacosmeticsnepal.com",
     "tier": "3",
     "platform": null,
@@ -2513,20 +2574,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "megashopnepal.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fitness"
   },
   {
     "domain": "mishisa.com",
@@ -2607,7 +2654,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: TimeoutError"
     ],
     "final_url": "https://panchakanyamobile.com.np",
     "ldjson_types": [],
@@ -2720,6 +2767,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "thekickersnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.thekickersnepal.com/",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "thriftmandu.com",
     "tier": "3",
     "platform": null,
@@ -2743,6 +2804,20 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://tshirtnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "yara.com.np",
+    "tier": "3",
+    "platform": "next.js",
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://yara.com.np",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2798,6 +2873,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "itti.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "juju-wears.com",
     "tier": "dead",
     "platform": null,
@@ -2806,46 +2891,6 @@
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "kbeautynp.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "khudra.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: HTTPError: HTTP Error 520: <none>"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "maayus.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "makuratech.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "marknepal.com",
@@ -2944,26 +2989,6 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "tsarmoire.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "yara.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
     ],
     "vertical_hint": "Fashion"
   }
