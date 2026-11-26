@@ -151,8 +151,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Acer Aspire Lite 15.6-Inch i3 Productivity Laptop",
+    "variants_with_compare_at": 5,
+    "sample_title": "MSI Forge GK100 Full-Size RGB Gaming Keyboard",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "STRIDER 768-BLACK/GREY Sports Shoes For Men &#8211; Caliber Shoes Nepal",
+    "sample_title": "STRIDER 768-WHITE/LT.GR Sports Shoes For Men &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -182,7 +182,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Thai Fisherman Yoga Trouser Wholesale | Made in Nepal",
+    "sample_title": "Custom Thai Fisherman Trousers Wholesale | Private Labeling and Worldwide Shipping",
     "vertical_hint": "Fashion"
   },
   {
@@ -270,7 +270,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Floral Print Cute Bow Decor Boxer Panties",
+    "sample_title": "Seamless Deep V Mesh Wireless B Cup Jelly Bra",
     "vertical_hint": "Fashion"
   },
   {
@@ -379,7 +379,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Gurkha Khukuri",
+    "sample_title": "Gurkha ladies silver blue dial watch",
     "vertical_hint": "Fashion"
   },
   {
@@ -476,8 +476,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Lenovo LOQ 15AHP10 (AMD Ryzen™ 7 250 Series 2 Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 5050 8GB Graphics | 15.6&#8243; FHD 144Hz IPS Display | 1 Year Warranty)",
+    "variants_with_compare_at": 5,
+    "sample_title": "Dell Alienware Aurora 16 Gaming (Intel Core™ 7 240H Series 2 Processor | 16GB RAM | 1TB SSD | NVIDIA® RTX 5050 8GB Graphics Card | 16&#8243; (2560&#215;1600) 120Hz Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -493,8 +493,8 @@
     ],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Himalayan Outfits Bodysuit",
+    "variants_with_compare_at": 0,
+    "sample_title": "Pintola Organic Brown Rice Cakes 125g – Unsalted",
     "vertical_hint": "Fitness"
   },
   {
@@ -559,8 +559,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 19,
-    "variants_with_compare_at": 19,
+    "sample_variants": 16,
+    "variants_with_compare_at": 16,
     "sample_title": "Kantha Reversible  Boho Bralette",
     "vertical_hint": "Fashion"
   },
@@ -576,7 +576,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "R.O.M. Knee Brace 22&#8221;/ 56cm",
+    "sample_title": "Haiden Control D  Nebulizer",
     "vertical_hint": "Electronics"
   },
   {
@@ -736,14 +736,13 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://maxnepal.com.np",
     "ldjson_types": [
       "ElectronicsStore"
     ],
-    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 1,
     "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
@@ -763,24 +762,9 @@
     ],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "PA-114 &#8211; Dainty Gold Plated Diamond-Cut Chain Anklet Pair with Tiny Bell Clasps",
+    "variants_with_compare_at": 5,
+    "sample_title": "NS-619 &#8211; Statement Festive Red Hydropotey Beaded Necklace Set with Floral &#038; Bell Motif Drops",
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "megashopnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
-    "vertical_hint": "Fitness"
   },
   {
     "domain": "mheecha.com",
@@ -855,9 +839,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 18,
-    "variants_with_compare_at": 0,
-    "sample_title": "Floral Embroidered Tibetan Mala Bags",
+    "sample_variants": 15,
+    "variants_with_compare_at": 1,
+    "sample_title": "Free Keychain- BFCM Campaign",
     "vertical_hint": "Fashion"
   },
   {
@@ -902,7 +886,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Himalayan Handmade Wool Christmas Hat &#8211; Wholesale",
+    "sample_title": "Fair Trade 100% Wool Patchwork Winter Jackets with Polar Fleece Lining from Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -943,9 +927,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 11,
+    "sample_variants": 12,
     "variants_with_compare_at": 0,
-    "sample_title": "Purple Silk Men Kurtha Set",
+    "sample_title": "Red saree",
     "vertical_hint": "Fashion"
   },
   {
@@ -973,7 +957,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Kids Orange Sporty Sunglass",
+    "sample_title": "Limitless Brown Square Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -1142,9 +1126,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 20,
-    "variants_with_compare_at": 2,
-    "sample_title": "Nyano Pullover - Ivory",
+    "sample_variants": 13,
+    "variants_with_compare_at": 13,
+    "sample_title": "Thendup Bandana 2 Pack - Crane Print",
     "vertical_hint": "Fashion"
   },
   {
@@ -1228,7 +1212,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Black Traditional Daura Suruwal for Men | LOPHO",
+    "sample_title": "Traditional Black Daura Suruwal for Men | LOPHO",
     "vertical_hint": "Fashion"
   },
   {
@@ -1265,7 +1249,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Workwear Champagne Dial Rose Gold Metal Strap Analog Watch For Women",
+    "sample_title": "Titan Raga Mother of Pearl Dial Rose Gold Metal Strap Analog Watch for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1330,9 +1314,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 43,
-    "variants_with_compare_at": 43,
-    "sample_title": "Womens Woolen Plaid Newsboy Beret Cap",
+    "sample_variants": 26,
+    "variants_with_compare_at": 26,
+    "sample_title": "Men Navy Blue Sweatshirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -1405,20 +1389,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "allureinternational.com.np",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://allureinternational.com.np",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "aoneleathercraft.com",
     "tier": "2",
     "platform": null,
@@ -1435,11 +1405,25 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "beautyhubnepal.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://beautyhubnepal.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "beautynpl.com",
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: TimeoutError",
+      "products.json: HTTPError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -1493,6 +1477,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "durbarmart.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://durbarmart.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "ekjor.com",
     "tier": "2",
     "platform": null,
@@ -1539,7 +1537,7 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: JSONDecodeError",
+      "products.json: TimeoutError",
       "wc-store-api: JSONDecodeError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -1749,7 +1747,7 @@
     "tier": "2",
     "platform": "next.js",
     "notes": [
-      "products.json: TimeoutError",
+      "products.json: JSONDecodeError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -2132,20 +2130,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "beautyhubnepal.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://beautyhubnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "beautynepalshop.com",
     "tier": "3",
     "platform": "magento",
@@ -2330,7 +2314,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://dihho.com",
     "ldjson_types": [
@@ -2352,20 +2336,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "durbarmart.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://durbarmart.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "estore.com.np",
@@ -2485,6 +2455,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "hempplanetnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://hempplanetnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "hubanepal.com",
     "tier": "3",
     "platform": "wix",
@@ -2576,6 +2560,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://megashopnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mishisa.com",
     "tier": "3",
     "platform": "next.js",
@@ -2654,7 +2652,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://panchakanyamobile.com.np",
     "ldjson_types": [],
@@ -2823,6 +2821,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "allureinternational.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "basemark.com.np",
     "tier": "dead",
     "platform": null,
@@ -2849,16 +2857,6 @@
     "notes": [
       "products.json: HTTPError",
       "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "hempplanetnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     ],
     "vertical_hint": "Fashion"
   },
