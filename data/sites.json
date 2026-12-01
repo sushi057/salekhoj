@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 10,
+    "sample_variants": 8,
     "variants_with_compare_at": 0,
-    "sample_title": "NIKE HERITAGE BAG",
+    "sample_title": "Nike Therma-FIT Camo AOP Pullover Hoodie",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 10,
+    "sample_variants": 8,
     "variants_with_compare_at": 0,
-    "sample_title": "NIKE HERITAGE BAG",
+    "sample_title": "Nike Therma-FIT Camo AOP Pullover Hoodie",
     "vertical_hint": "Fashion"
   },
   {
@@ -44,7 +44,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "LATTAFA ART OF NATURE II 100ML |FOR HIM",
+    "sample_title": "KHADLAJ CAFFE LATTE  100ML |UNISEX",
     "vertical_hint": "Beauty"
   },
   {
@@ -130,7 +130,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Hikari Skin Essentials Ultra Fresh &#038; Premium Sun Perfect Tinted Sunscreen &#8211; 50ml",
+    "sample_title": "Rue Broca Hooked Azure Pour Homme EDP-100ML",
     "vertical_hint": "Beauty"
   },
   {
@@ -139,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 24,
+    "sample_variants": 23,
     "variants_with_compare_at": 0,
-    "sample_title": "BLACK BOX",
+    "sample_title": "SIGNATURE CURSIVE",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Anker Zolo 10000mAh Power Bank with Built-In Cables",
+    "sample_variants": 6,
+    "variants_with_compare_at": 6,
+    "sample_title": "Anker Sport X20 Workout Earbuds with ANC and IP68",
     "vertical_hint": "Fashion"
   },
   {
@@ -223,7 +223,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Laxmi Coarse Sooji Wheat Farina – 4 lb (1.81 kg)",
+    "sample_title": "Haldiram's Samosa 400 g",
     "vertical_hint": "Fashion"
   },
   {
@@ -270,7 +270,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Black Embroidery Floral Lace Lingerie Set",
+    "sample_title": "Tie Dye Gym Fitness Biker Shorts",
     "vertical_hint": "Fashion"
   },
   {
@@ -296,7 +296,7 @@
     "sample_products": 5,
     "sample_variants": 7,
     "variants_with_compare_at": 7,
-    "sample_title": "Handcrafted Kadam Chorten (Buddhist Stupa – Symbol of Enlightenment and Spiritual Blessings)",
+    "sample_title": "Himalayan Hand Painted Thanka",
     "vertical_hint": "Fashion"
   },
   {
@@ -388,7 +388,7 @@
     "sample_products": 5,
     "sample_variants": 15,
     "variants_with_compare_at": 15,
-    "sample_title": "JADE MERINO POLO SWEATER",
+    "sample_title": "DOVE MERINO QUARTER ZIP SWEATER",
     "vertical_hint": "Fashion"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Sony Ps5 Controller White Playstation 5 Joystick White",
+    "variants_with_compare_at": 5,
+    "sample_title": "HP Notebook 14 (Intel N150 Processor | 4GB RAM | 256GB SSD | Intel® Graphics | 14-inch Display | Tranquil Pink)",
     "vertical_hint": "Electronics"
   },
   {
@@ -476,7 +476,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Pintola Organic Brown Rice Cakes 125g – Unsalted",
+    "sample_title": "Optimum Nutrition Gold Standard 100% Whey Protein 1 lb – Double rich chocolate",
     "vertical_hint": "Fitness"
   },
   {
@@ -500,9 +500,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 55,
-    "variants_with_compare_at": 37,
-    "sample_title": "TBL Trail Runner Sneakers GS186",
+    "sample_variants": 51,
+    "variants_with_compare_at": 39,
+    "sample_title": "SONGTA Trail Sneakers For Men GS190",
     "vertical_hint": "Fashion"
   },
   {
@@ -558,7 +558,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Wrist Wrap (Neoprene)",
+    "sample_title": "Pod for Walking Stick (19mm)",
     "vertical_hint": "Electronics"
   },
   {
@@ -714,6 +714,23 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maxnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -730,21 +747,6 @@
     "variants_with_compare_at": 5,
     "sample_title": "NS-619 &#8211; Statement Festive Red Hydropotey Beaded Necklace Set with Floral &#038; Bell Motif Drops",
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "megashopnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
-    "vertical_hint": "Fitness"
   },
   {
     "domain": "mheecha.com",
@@ -937,7 +939,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Limitless Grey Brown Sporty Sunglass",
+    "sample_title": "CP Brown Square Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -956,19 +958,19 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "obsessioncosmetics.com",
+    "domain": "onlineit.com.np",
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://obsessioncosmetics.com",
+    "final_url": "https://onlineit.com.np",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#038; Setting Powder -BANANA BREAD 6g",
-    "vertical_hint": "Beauty"
+    "variants_with_compare_at": 2,
+    "sample_title": "Lenovo IdeaPad Slim 3 14ARP10 | Ryzen 7 170 Processor | Radeon 680M Graphics | 16GB DDR5 RAM | 512GB NVMe SSD | 14″ WUXGA IPS Display | Backlit Keyboard",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "primeemarket.com",
@@ -1046,9 +1048,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 40,
-    "variants_with_compare_at": 40,
-    "sample_title": "Mustard Gold Silk Blend Embroidered Straight Kurta Set with Printed Dupatta",
+    "sample_variants": 21,
+    "variants_with_compare_at": 21,
+    "sample_title": "Elegant Champagne Beige Embroidered Anarkali Suit Set with Dupatta",
     "vertical_hint": "Fashion"
   },
   {
@@ -1195,7 +1197,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Black Sporty Men Sunglasses (P419BK3)",
+    "sample_title": "Titan Green Dial Brown Stainless Steel Strap Open Heart Automatic Watch for Men",
     "vertical_hint": "Fashion"
   },
   {
@@ -1260,9 +1262,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
-    "variants_with_compare_at": 9,
-    "sample_title": "Men Brass Round Dial & Bracelet Style Straps Analogue, Brown",
+    "sample_variants": 78,
+    "variants_with_compare_at": 78,
+    "sample_title": "STOCK-Men’s 3D Split Half-Zip Thickened Hooded Sweatshirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -1697,7 +1699,7 @@
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
-    "final_url": "https://www.healme.com.np/",
+    "final_url": "https://healme.com.np",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
@@ -1721,7 +1723,7 @@
     "tier": "2",
     "platform": "next.js",
     "notes": [
-      "products.json: JSONDecodeError",
+      "products.json: TimeoutError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -1791,22 +1793,6 @@
     "final_url": "https://www.makuratech.com/",
     "ldjson_types": [
       "Organization "
-    ],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "maxnepal.com.np",
-    "tier": "2",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://maxnepal.com.np",
-    "ldjson_types": [
-      "ElectronicsStore"
     ],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -1890,15 +1876,15 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "onlineit.com.np",
+    "domain": "onin.com.np",
     "tier": "2",
-    "platform": "woocommerce",
+    "platform": null,
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
+      "wc-store-api: JSONDecodeError"
     ],
-    "final_url": "https://onlineit.com.np",
+    "final_url": "https://onin.com.np",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -2177,20 +2163,6 @@
       "LocalBusiness",
       "WebSite"
     ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "bishrom.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://bishrom.com/wp-admin/setup-config.php",
-    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2654,20 +2626,6 @@
     "vertical_hint": "Fitness"
   },
   {
-    "domain": "onin.com.np",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://onin.com.np",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "panchakanyamobile.com.np",
     "tier": "3",
     "platform": null,
@@ -2695,20 +2653,6 @@
       "LocalBusiness",
       "WebSite"
     ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "regencywatch.com.np",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://regencywatch.com.np",
-    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2839,6 +2783,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "bishrom.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "caretobeauty.com",
     "tier": "dead",
     "platform": null,
@@ -2899,6 +2853,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 503: Service Unavailable"
+    ],
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mudita.com.np",
     "tier": "dead",
     "platform": null,
@@ -2929,6 +2893,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "obsessioncosmetics.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 502: Bad Gateway"
+    ],
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "plussizenepal.com",
     "tier": "dead",
     "platform": null,
@@ -2945,6 +2919,16 @@
     "notes": [
       "products.json: URLError",
       "home: URLError: <urlopen error [Errno 111] Connection refused>"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "regencywatch.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   },
