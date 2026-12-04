@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 8,
+    "sample_variants": 10,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Therma-FIT Camo AOP Pullover Hoodie",
+    "sample_title": "YEEZY GAP Engineered by Balenciaga T-Cut Parka",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 8,
+    "sample_variants": 10,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Therma-FIT Camo AOP Pullover Hoodie",
+    "sample_title": "YEEZY GAP Engineered by Balenciaga T-Cut Parka",
     "vertical_hint": "Fashion"
   },
   {
@@ -68,9 +68,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
+    "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Japanese Peony Glitter Print Wide Pants",
+    "sample_title": "Japanese Lucky Motif Kitchen Cloth",
     "vertical_hint": "Fashion"
   },
   {
@@ -139,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 23,
+    "sample_variants": 24,
     "variants_with_compare_at": 0,
-    "sample_title": "SIGNATURE CURSIVE",
+    "sample_title": "WASHED BOXY HELUS",
     "vertical_hint": "Fashion"
   },
   {
@@ -152,7 +152,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 3,
-    "sample_title": "Blackview DCM8 Dual Screen Portable Monitor for Laptops",
+    "sample_title": "UGREEN 67W USB-C Laptop Power Bank with Built-In Cable",
     "vertical_hint": "Fashion"
   },
   {
@@ -270,7 +270,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Tie Dye Gym Fitness Biker Shorts",
+    "sample_title": "Lavender Embroidery Floral Lace Lingerie Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -470,9 +470,7 @@
       "products.json: HTTPError"
     ],
     "final_url": "https://jirihealth.com",
-    "ldjson_types": [
-      "FAQPage"
-    ],
+    "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
@@ -557,8 +555,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Daewoo Multiplug | Daewoo Extension Cord | 6 Way Out Sockets | 2.5m Long Cable | 6 Charging ports | Overload Protector | Hot selling | Hot trendy item | Hot Sales | C-type charging | A-type Charging &#038; Chargers | Daewoo Multi plug",
+    "variants_with_compare_at": 5,
+    "sample_title": "Debit/ Credit Card Wallet/ Security Debit/ Credit Card Holder/ Business Card Case",
     "vertical_hint": "Electronics"
   },
   {
@@ -649,8 +647,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "lenovo IdeaPad Slim 3 15AMN8-AMD Ryzen™ 5 40/8GB RAM LPDDR5/256GB SSD/15.6&#8243; Full HD/Windows 11 Home (Abyss Blue)",
+    "variants_with_compare_at": 2,
+    "sample_title": "Acer Aspire Lite-Intel® Core™ 5-120U 14th Gen/16GB RAM DDR4/512GB SSD/15.6&#8243; Full HD IPS Screen/Intel® UHD Graphics (Silver)",
     "vertical_hint": "Electronics"
   },
   {
@@ -714,23 +712,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "maxnepal.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://maxnepal.com.np",
-    "ldjson_types": [
-      "ElectronicsStore"
-    ],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -744,24 +725,9 @@
     ],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "NS-619 &#8211; Statement Festive Red Hydropotey Beaded Necklace Set with Floral &#038; Bell Motif Drops",
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "megashopnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
     "variants_with_compare_at": 3,
-    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
-    "vertical_hint": "Fitness"
+    "sample_title": "RI-427 &#8211; Blooming Lotus Petal Gold Plated Adjustable Statement Ring for Women",
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "mheecha.com",
@@ -983,24 +949,9 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
+    "variants_with_compare_at": 0,
     "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#038; Setting Powder -BANANA BREAD 6g",
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "onlineit.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://onlineit.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Lenovo IdeaPad Slim 3 14ARP10 | Ryzen 7 170 Processor | Radeon 680M Graphics | 16GB DDR5 RAM | 512GB NVMe SSD | 14″ WUXGA IPS Display | Backlit Keyboard",
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "primeemarket.com",
@@ -1227,7 +1178,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Green Dial Brown Stainless Steel Strap Open Heart Automatic Watch for Men",
+    "sample_title": "Titan Raga Mother of Pearl Dial Rose Gold Metal Strap Analog Watch for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1292,9 +1243,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 68,
-    "variants_with_compare_at": 68,
-    "sample_title": "Men’s Autumn Winter Stand-Up Collar Cardigan",
+    "sample_variants": 118,
+    "variants_with_compare_at": 118,
+    "sample_title": "Women Retro Chunky High Heel Mary Jane Shoes",
     "vertical_hint": "Fashion"
   },
   {
@@ -1439,20 +1390,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "choicemandu.com",
-    "tier": "2",
-    "platform": "opencart",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://choicemandu.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "cplanetnp.com",
     "tier": "2",
     "platform": null,
@@ -1509,6 +1446,20 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "epharmacy.com.np",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.epharmacy.com.np/",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "evanmens.com",
@@ -1719,20 +1670,6 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "jhoomkanepal.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://jhoomkanepal.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "kbeautynp.com",
@@ -2356,20 +2293,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "epharmacy.com.np",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://www.epharmacy.com.np/",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "estore.com.np",
     "tier": "3",
     "platform": null,
@@ -2612,6 +2535,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://megashopnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mishisa.com",
     "tier": "3",
     "platform": "next.js",
@@ -2851,6 +2788,16 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "choicemandu.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
@@ -2881,6 +2828,16 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "jhoomkanepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: URLError",
+      "home: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "juju-wears.com",
     "tier": "dead",
     "platform": null,
@@ -2899,6 +2856,16 @@
       "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "maxnepal.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 404: Not Found"
+    ],
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "mudita.com.np",
@@ -2929,6 +2896,16 @@
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
     ],
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "onlineit.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 404: Not Found"
+    ],
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "plussizenepal.com",
