@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 10,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "YEEZY GAP Engineered by Balenciaga T-Cut Parka",
+    "sample_title": "Kanye West VULTURES Korea Exclusive T-Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 10,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "YEEZY GAP Engineered by Balenciaga T-Cut Parka",
+    "sample_title": "Kanye West VULTURES Korea Exclusive T-Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -70,7 +70,7 @@
     "sample_products": 5,
     "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Japanese Lucky Motif Kitchen Cloth",
+    "sample_title": "WAGOROMO - Haori Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -129,8 +129,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Banana Boat Sport Sensitive Sunscreen Spray SPF 50+ PA++++, (170g)",
+    "variants_with_compare_at": 4,
+    "sample_title": "L’Oreal Paris Glycolic Gloss Shine Sealing Conditioner &#8211; 340ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -151,8 +151,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "UGREEN 67W USB-C Laptop Power Bank with Built-In Cable",
+    "variants_with_compare_at": 5,
+    "sample_title": "UGREEN 100W Power Bank with 12,000mAh Capacity",
     "vertical_hint": "Fashion"
   },
   {
@@ -270,7 +270,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Lavender Embroidery Floral Lace Lingerie Set",
+    "sample_title": "Solid Racer Back Padded Sports Bra",
     "vertical_hint": "Fashion"
   },
   {
@@ -294,9 +294,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 7,
-    "variants_with_compare_at": 7,
-    "sample_title": "Himalayan Hand Painted Thanka",
+    "sample_variants": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Jhola for Lama, Monk",
     "vertical_hint": "Fashion"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Lenovo IdeaCentre AIO 2026 (Intel Core Ultra 5 226V Processor | 16GB LPDDR5X-8533 RAM | 512GB NVMe SSD | Integrated Intel Arc 130V | 23.8&#8243; 2K IPS (1920 x 1080) Display)",
+    "variants_with_compare_at": 2,
+    "sample_title": "Lenovo ideapad Slim 3 14ARP10 (AMD Ryzen 7 170 100 Series Processor | 16GB RAM | 512GB SSD | AMD Radeon Graphics | 14&#8243; WUXGA IPS Touch Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -504,21 +504,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kallistodesignsnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://kallistodesignsnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Scalloped Stole",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "kapadaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -555,8 +540,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Debit/ Credit Card Wallet/ Security Debit/ Credit Card Holder/ Business Card Case",
+    "variants_with_compare_at": 0,
+    "sample_title": "Compression Garment Face Open Hood",
     "vertical_hint": "Electronics"
   },
   {
@@ -632,8 +617,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Bejeweled Cotton Jeans",
+    "variants_with_compare_at": 2,
+    "sample_title": "Baby henley jumper",
     "vertical_hint": "Fashion"
   },
   {
@@ -802,9 +787,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 18,
-    "variants_with_compare_at": 0,
-    "sample_title": "Floral Embroidered Tibetan Mala Bags",
+    "sample_variants": 31,
+    "variants_with_compare_at": 1,
+    "sample_title": "Raw Silf Tibetal Mala Bags- Small",
     "vertical_hint": "Fashion"
   },
   {
@@ -952,6 +937,21 @@
     "variants_with_compare_at": 0,
     "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#038; Setting Powder -BANANA BREAD 6g",
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "onlineit.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://onlineit.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 2,
+    "sample_title": "Lenovo IdeaPad Slim 3 14ARP10 | Ryzen 7 170 Processor | Radeon 680M Graphics | 16GB DDR5 RAM | 512GB NVMe SSD | 14″ WUXGA IPS Display | Backlit Keyboard",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "primeemarket.com",
@@ -1243,9 +1243,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 118,
-    "variants_with_compare_at": 118,
-    "sample_title": "Women Retro Chunky High Heel Mary Jane Shoes",
+    "sample_variants": 82,
+    "variants_with_compare_at": 82,
+    "sample_title": "STOCK-Women's Premium Light Luxury Retro Square Niche Watch",
     "vertical_hint": "Fashion"
   },
   {
@@ -1305,8 +1305,8 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
+      "products.json: TimeoutError",
+      "wc-store-api: URLError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://alamtech.com.np",
@@ -1314,20 +1314,6 @@
       "Organization",
       "WebSite"
     ],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "allureinternational.com.np",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://allureinternational.com.np",
-    "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
   },
@@ -1824,20 +1810,6 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://nvnightvision.com/np",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "onin.com.np",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://onin.com.np",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -2363,7 +2335,9 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://gnextcom.com",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "Organization"
+    ],
     "price_in_html": false,
     "vertical_hint": "Electronics"
   },
@@ -2394,20 +2368,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fitness"
-  },
-  {
-    "domain": "hamroshringar.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://www.hamroshringar.com/",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "hempplanetnepal.com",
@@ -2487,6 +2447,20 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "jhoomkanepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://jhoomkanepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "kathmanduclothing.com",
@@ -2605,6 +2579,20 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fitness"
+  },
+  {
+    "domain": "onin.com.np",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://onin.com.np",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "panchakanyamobile.com.np",
@@ -2768,6 +2756,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "allureinternational.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 503: Service Unavailable"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "basemark.com.np",
     "tier": "dead",
     "platform": null,
@@ -2808,6 +2806,16 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "hamroshringar.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 502: Bad Gateway"
+    ],
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "imartnepal.com",
     "tier": "dead",
     "platform": null,
@@ -2828,22 +2836,22 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "jhoomkanepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "juju-wears.com",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: URLError",
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "kallistodesignsnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: TimeoutError",
+      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2863,7 +2871,7 @@
     "platform": null,
     "notes": [
       "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 404: Not Found"
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Electronics"
   },
@@ -2896,16 +2904,6 @@
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "onlineit.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 404: Not Found"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "plussizenepal.com",
