@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
+    "sample_variants": 8,
     "variants_with_compare_at": 0,
-    "sample_title": "Kanye West VULTURES Korea Exclusive T-Shirt",
+    "sample_title": "The North Face casual short-sleeved T-shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
+    "sample_variants": 8,
     "variants_with_compare_at": 0,
-    "sample_title": "Kanye West VULTURES Korea Exclusive T-Shirt",
+    "sample_title": "The North Face casual short-sleeved T-shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -27,9 +27,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 62,
+    "sample_variants": 50,
     "variants_with_compare_at": 0,
-    "sample_title": "Women's Double Buckle Slides – Rexine Upper with EVA Insole & Durable PU Sole",
+    "sample_title": "Women's EVA Flip Flops – Lightweight Comfort Thong Sandals for Everyday Wear",
     "vertical_hint": "Fashion"
   },
   {
@@ -129,8 +129,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "L’Oreal Paris Glycolic Gloss Shine Sealing Conditioner &#8211; 340ml",
+    "variants_with_compare_at": 5,
+    "sample_title": "Calvin Klein Beauty Eau de Parfum &#8211; 50ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -139,7 +139,7 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 24,
+    "sample_variants": 23,
     "variants_with_compare_at": 0,
     "sample_title": "WASHED BOXY HELUS",
     "vertical_hint": "Fashion"
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "UGREEN 100W Power Bank with 12,000mAh Capacity",
+    "sample_variants": 6,
+    "variants_with_compare_at": 6,
+    "sample_title": "Anker 322 60W USB-C to USB-C Braided Cable",
     "vertical_hint": "Fashion"
   },
   {
@@ -459,7 +459,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 2,
-    "sample_title": "Lenovo ideapad Slim 3 14ARP10 (AMD Ryzen 7 170 100 Series Processor | 16GB RAM | 512GB SSD | AMD Radeon Graphics | 14&#8243; WUXGA IPS Touch Display)",
+    "sample_title": "Lenovo ThinkBook 14 G7 (AMD Ryzen 7 7735HS  Processor | 16GB RAM |  512GB SSD | AMD Graphics | 14&#8221; WUXGA IPS Display | Backlit Keyboard | 1 Year Authorized Warranty)",
     "vertical_hint": "Electronics"
   },
   {
@@ -504,18 +504,18 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kapadaa.com",
+    "domain": "kallistodesignsnepal.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://kapadaa.com",
+    "final_url": "https://kallistodesignsnepal.com",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Men&#8217;s Off-White Slim Fit Cotton Twill Chinos",
+    "variants_with_compare_at": 0,
+    "sample_title": "Scalloped Stole",
     "vertical_hint": "Fashion"
   },
   {
@@ -524,8 +524,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
-    "variants_with_compare_at": 14,
+    "sample_variants": 12,
+    "variants_with_compare_at": 7,
     "sample_title": "Witchy Potion Celestial Maxi Dress",
     "vertical_hint": "Fashion"
   },
@@ -905,7 +905,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Silver Double Bar Eyeglass",
+    "sample_title": "Silver Square Metal Eyeglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -1208,7 +1208,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Apple MacBook Air M2 13.6-inch Laptop (16GB RAM, 512GB SSD, 8-Core CPU, 10-Core GPU, Liquid Retina Display, Midnight, macOS, 1 Year Extended Warranty + 1 Year Official Warranty)",
+    "sample_title": "ASUS ZenBook S14 OLED UX5406SA 14&#8243; 3K OLED Laptop | Intel Core Ultra 7 256V | 16GB RAM | 1TB SSD | 1 Year Asus Perfect Warranty + 2 Year Warranty",
     "vertical_hint": "Electronics"
   },
   {
@@ -1243,9 +1243,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 82,
-    "variants_with_compare_at": 82,
-    "sample_title": "STOCK-Women's Premium Light Luxury Retro Square Niche Watch",
+    "sample_variants": 54,
+    "variants_with_compare_at": 54,
+    "sample_title": "STOCK-Canvas Women's Large Capacity Zipper Tote Shoulder Bag",
     "vertical_hint": "Fashion"
   },
   {
@@ -1305,8 +1305,8 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: TimeoutError",
-      "wc-store-api: URLError",
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://alamtech.com.np",
@@ -1732,6 +1732,22 @@
     "final_url": "https://www.makuratech.com/",
     "ldjson_types": [
       "Organization "
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "maxnepal.com.np",
+    "tier": "2",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
     ],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -2370,6 +2386,20 @@
     "vertical_hint": "Fitness"
   },
   {
+    "domain": "hamroshringar.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.hamroshringar.com/",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "hempplanetnepal.com",
     "tier": "3",
     "platform": null,
@@ -2806,16 +2836,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "hamroshringar.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 502: Bad Gateway"
-    ],
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "imartnepal.com",
     "tier": "dead",
     "platform": null,
@@ -2846,12 +2866,12 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kallistodesignsnepal.com",
+    "domain": "kapadaa.com",
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
+      "products.json: URLError",
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2864,16 +2884,6 @@
       "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "maxnepal.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "mudita.com.np",
