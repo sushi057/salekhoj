@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 8,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "The North Face casual short-sleeved T-shirt",
+    "sample_title": "Ray-Ban RB3763M Scuderia Ferrari Sunglasses",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 8,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "The North Face casual short-sleeved T-shirt",
+    "sample_title": "Ray-Ban RB3763M Scuderia Ferrari Sunglasses",
     "vertical_hint": "Fashion"
   },
   {
@@ -27,9 +27,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 50,
-    "variants_with_compare_at": 0,
-    "sample_title": "Women's EVA Flip Flops – Lightweight Comfort Thong Sandals for Everyday Wear",
+    "sample_variants": 38,
+    "variants_with_compare_at": 5,
+    "sample_title": "Men's Double Buckle Slides – Rexine Upper, Cushioned PU Insole & Lightweight EVA Sole",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 6,
-    "variants_with_compare_at": 6,
-    "sample_title": "Anker 322 60W USB-C to USB-C Braided Cable",
+    "sample_variants": 8,
+    "variants_with_compare_at": 4,
+    "sample_title": "HONOR X7e Plus 4G Smartphone with 8100mAh Battery",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "BRUNOX 577SR &#8211; Coffee Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
+    "sample_title": "ARCHER D484SN &#8211; Olive Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Lenovo ThinkBook 14 G7 (AMD Ryzen 7 7735HS  Processor | 16GB RAM |  512GB SSD | AMD Graphics | 14&#8221; WUXGA IPS Display | Backlit Keyboard | 1 Year Authorized Warranty)",
+    "variants_with_compare_at": 3,
+    "sample_title": "Acer Nitro V16 2026 (Intel Core 7 240H Series 2 Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 5050 8GB Graphics | 4-Zone RGB Backlit Keyboard | 16&#8243; WUXGA 165Hz Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -541,7 +541,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Compression Garment Face Open Hood",
+    "sample_title": "Maybelline New York Colossal Bold Eyeliner, Black | 3g by Genuine Collection",
     "vertical_hint": "Electronics"
   },
   {
@@ -632,8 +632,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Acer Aspire Lite-Intel® Core™ 5-120U 14th Gen/16GB RAM DDR4/512GB SSD/15.6&#8243; Full HD IPS Screen/Intel® UHD Graphics (Silver)",
+    "variants_with_compare_at": 0,
+    "sample_title": "Dell XPS 13 13260 Intel® Series 3 Core™ 5-320 Processor/16GB LPDDR5x/512GB SSD/13.4&#8243;, Touch, 2.5K (2560&#215;1600),120Hz/Intel® Graphics/Backlit Keyboard/Windows 11 Home (SKY)",
     "vertical_hint": "Electronics"
   },
   {
@@ -649,21 +649,6 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Women&#8217;s Bone Pocket Long Coat",
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "maayus.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: JSONDecodeError"
-    ],
-    "final_url": "https://www.maayus.com/",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Baby Casual Lace-Up Sneakers",
     "vertical_hint": "Fashion"
   },
   {
@@ -787,8 +772,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 31,
-    "variants_with_compare_at": 1,
+    "sample_variants": 34,
+    "variants_with_compare_at": 0,
     "sample_title": "Raw Silf Tibetal Mala Bags- Small",
     "vertical_hint": "Fashion"
   },
@@ -905,7 +890,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Silver Square Metal Eyeglass",
+    "sample_title": "Hexagon Metal Golden Eyeglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -1178,7 +1163,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Raga Mother of Pearl Dial Rose Gold Metal Strap Analog Watch for Women",
+    "sample_title": "SF Hexa Digital Dial Unisex Watch With Polyurethane Strap",
     "vertical_hint": "Fashion"
   },
   {
@@ -1208,7 +1193,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "ASUS ZenBook S14 OLED UX5406SA 14&#8243; 3K OLED Laptop | Intel Core Ultra 7 256V | 16GB RAM | 1TB SSD | 1 Year Asus Perfect Warranty + 2 Year Warranty",
+    "sample_title": "Lenovo LOQ 15 Gaming Laptop 2025 Intel Core i5 13450HX | RTX 3050 | 16GB RAM | 512 SSD | 15.6&#8243; FHD (1920&#215;1080)144Hz | | 1 Year warranty display",
     "vertical_hint": "Electronics"
   },
   {
@@ -1243,9 +1228,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 54,
-    "variants_with_compare_at": 54,
-    "sample_title": "STOCK-Canvas Women's Large Capacity Zipper Tote Shoulder Bag",
+    "sample_variants": 38,
+    "variants_with_compare_at": 38,
+    "sample_title": "Men Round Toe Sneakers, White",
     "vertical_hint": "Fashion"
   },
   {
@@ -1371,6 +1356,20 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://chasmahub.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://choicemandu.com",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Fashion"
@@ -1732,22 +1731,6 @@
     "final_url": "https://www.makuratech.com/",
     "ldjson_types": [
       "Organization "
-    ],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "maxnepal.com.np",
-    "tier": "2",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://maxnepal.com.np",
-    "ldjson_types": [
-      "ElectronicsStore"
     ],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -2539,20 +2522,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "megashopnepal.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fitness"
-  },
-  {
     "domain": "mishisa.com",
     "tier": "3",
     "platform": "next.js",
@@ -2694,7 +2663,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://swisstimepiecesnepal.com",
     "ldjson_types": [],
@@ -2816,16 +2785,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "choicemandu.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
@@ -2876,6 +2835,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maayus.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "marknepal.com",
     "tier": "dead",
     "platform": null,
@@ -2884,6 +2853,26 @@
       "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "maxnepal.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "megashopnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Fitness"
   },
   {
     "domain": "mudita.com.np",
