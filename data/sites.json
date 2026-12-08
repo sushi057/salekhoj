@@ -7,7 +7,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Ray-Ban RB3763M Scuderia Ferrari Sunglasses",
+    "sample_title": "Ray-Ban Wayfarer Way RB2241 Sunglasses",
     "vertical_hint": "Fashion"
   },
   {
@@ -18,7 +18,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Ray-Ban RB3763M Scuderia Ferrari Sunglasses",
+    "sample_title": "Ray-Ban Wayfarer Way RB2241 Sunglasses",
     "vertical_hint": "Fashion"
   },
   {
@@ -27,9 +27,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 38,
+    "sample_variants": 45,
     "variants_with_compare_at": 5,
-    "sample_title": "Men's Double Buckle Slides – Rexine Upper, Cushioned PU Insole & Lightweight EVA Sole",
+    "sample_title": "Men's Comfortable EVA Slides with Textured Wide Strap",
     "vertical_hint": "Fashion"
   },
   {
@@ -130,7 +130,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Calvin Klein Beauty Eau de Parfum &#8211; 50ml",
+    "sample_title": "Swiss Beauty Glow Up Makeup Fixer &#8211; 100ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -141,7 +141,7 @@
     "sample_products": 5,
     "sample_variants": 23,
     "variants_with_compare_at": 0,
-    "sample_title": "WASHED BOXY HELUS",
+    "sample_title": "RED DINO EXCLUSIVE ZIPUP",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 8,
-    "variants_with_compare_at": 4,
-    "sample_title": "HONOR X7e Plus 4G Smartphone with 8100mAh Battery",
+    "sample_variants": 14,
+    "variants_with_compare_at": 1,
+    "sample_title": "HONOR CHOICE Watch 2 Epic GPS AMOLED Smartwatch",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "ARCHER D484SN &#8211; Olive Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
+    "sample_title": "ARCHER D484SN &#8211; Coffee Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Acer Nitro V16 2026 (Intel Core 7 240H Series 2 Processor | 16GB RAM | 512GB SSD | NVIDIA GeForce RTX 5050 8GB Graphics | 4-Zone RGB Backlit Keyboard | 16&#8243; WUXGA 165Hz Display)",
+    "variants_with_compare_at": 0,
+    "sample_title": "Redragon K552RGB-2 Kumara RGB Wired Mechanical Gaming Keyboard",
     "vertical_hint": "Electronics"
   },
   {
@@ -498,9 +498,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 51,
-    "variants_with_compare_at": 39,
-    "sample_title": "SONGTA Trail Sneakers For Men GS190",
+    "sample_variants": 40,
+    "variants_with_compare_at": 0,
+    "sample_title": "GoldStar KODA Casual Sneakers For Men GS195",
     "vertical_hint": "Fashion"
   },
   {
@@ -524,9 +524,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 12,
-    "variants_with_compare_at": 7,
-    "sample_title": "Witchy Potion Celestial Maxi Dress",
+    "sample_variants": 16,
+    "variants_with_compare_at": 11,
+    "sample_title": "One-of-a-Kind Flowy Recycled Sari Maxi Skirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -540,8 +540,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Maybelline New York Colossal Bold Eyeliner, Black | 3g by Genuine Collection",
+    "variants_with_compare_at": 1,
+    "sample_title": "Nepali Handcrafted Cotton Lunch Bag | Vibrant Pattern Tiffin Box Carrier for Office &#038; School",
     "vertical_hint": "Electronics"
   },
   {
@@ -633,7 +633,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Dell XPS 13 13260 Intel® Series 3 Core™ 5-320 Processor/16GB LPDDR5x/512GB SSD/13.4&#8243;, Touch, 2.5K (2560&#215;1600),120Hz/Intel® Graphics/Backlit Keyboard/Windows 11 Home (SKY)",
+    "sample_title": "Lenovo IdeaPad Slim 3 15IWC11-Intel Core™ 5 320 Series 3/8GB RAM DDR5/256GB SSD/15.3&#8243; WUXGA Screen/Intel® Graphics/Windows 11 Home (Luna Grey)",
     "vertical_hint": "Electronics"
   },
   {
@@ -649,6 +649,21 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Women&#8217;s Bone Pocket Long Coat",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "maayus.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: JSONDecodeError"
+    ],
+    "final_url": "https://www.maayus.com/",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Baby Casual Lace-Up Sneakers",
     "vertical_hint": "Fashion"
   },
   {
@@ -698,6 +713,21 @@
     "variants_with_compare_at": 3,
     "sample_title": "RI-427 &#8211; Blooming Lotus Petal Gold Plated Adjustable Statement Ring for Women",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "megashopnepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://megashopnepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 3,
+    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
+    "vertical_hint": "Fitness"
   },
   {
     "domain": "mheecha.com",
@@ -924,21 +954,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "onlineit.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://onlineit.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Lenovo IdeaPad Slim 3 14ARP10 | Ryzen 7 170 Processor | Radeon 680M Graphics | 16GB DDR5 RAM | 512GB NVMe SSD | 14″ WUXGA IPS Display | Backlit Keyboard",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "primeemarket.com",
     "tier": "1",
     "platform": "shopify",
@@ -1040,9 +1055,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 13,
-    "variants_with_compare_at": 13,
-    "sample_title": "Thendup Bandana 2 Pack - Crane Print",
+    "sample_variants": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Vastu Accessory Bundle - North Atlantic",
     "vertical_hint": "Fashion"
   },
   {
@@ -1163,7 +1178,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "SF Hexa Digital Dial Unisex Watch With Polyurethane Strap",
+    "sample_title": "Titan Raga Showstopper Quartz Analog Rose Gold Dial Rose Gold Metal Strap Rectangular Shaped Watch For Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1228,9 +1243,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 38,
-    "variants_with_compare_at": 38,
-    "sample_title": "Men Round Toe Sneakers, White",
+    "sample_variants": 15,
+    "variants_with_compare_at": 15,
+    "sample_title": "STOCK-Long-Handle Household Toilet Brush with Base",
     "vertical_hint": "Fashion"
   },
   {
@@ -1356,20 +1371,6 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://chasmahub.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "choicemandu.com",
-    "tier": "2",
-    "platform": "opencart",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://choicemandu.com",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Fashion"
@@ -1814,6 +1815,20 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "onlineit.com.np",
+    "tier": "2",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://onlineit.com.np",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "qualitycomputer.com.np",
     "tier": "2",
     "platform": null,
@@ -2083,23 +2098,6 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.bigapplenepal.com/",
-    "ldjson_types": [
-      "LocalBusiness",
-      "WebSite"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "bishrom.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://bishrom.com/wp-admin/setup-config.php",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2412,10 +2410,7 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.hubanepal.com/",
-    "ldjson_types": [
-      "LocalBusiness",
-      "WebSite"
-    ],
+    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2617,10 +2612,7 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.purnaa.com/",
-    "ldjson_types": [
-      "LocalBusiness",
-      "WebSite"
-    ],
+    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2663,7 +2655,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://swisstimepiecesnepal.com",
     "ldjson_types": [],
@@ -2775,6 +2767,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "bishrom.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "caretobeauty.com",
     "tier": "dead",
     "platform": null,
@@ -2783,6 +2785,16 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "gndgadgets.com",
@@ -2835,16 +2847,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "maayus.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "marknepal.com",
     "tier": "dead",
     "platform": null,
@@ -2863,16 +2865,6 @@
       "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "megashopnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Fitness"
   },
   {
     "domain": "mudita.com.np",
