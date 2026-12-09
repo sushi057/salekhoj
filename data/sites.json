@@ -7,7 +7,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Ray-Ban Wayfarer Way RB2241 Sunglasses",
+    "sample_title": "CRIMINAL DAMAGE Leather Carpenter Pant",
     "vertical_hint": "Fashion"
   },
   {
@@ -18,7 +18,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Ray-Ban Wayfarer Way RB2241 Sunglasses",
+    "sample_title": "CRIMINAL DAMAGE Leather Carpenter Pant",
     "vertical_hint": "Fashion"
   },
   {
@@ -130,7 +130,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Swiss Beauty Glow Up Makeup Fixer &#8211; 100ml",
+    "sample_title": "NAAP Reju Core 4.0 Cream &#8211; Skin soothing, Barrier Strengthening (50ml)",
     "vertical_hint": "Beauty"
   },
   {
@@ -139,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 23,
+    "sample_variants": 24,
     "variants_with_compare_at": 0,
-    "sample_title": "RED DINO EXCLUSIVE ZIPUP",
+    "sample_title": "CYBER DOLL ZIPUP",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 14,
-    "variants_with_compare_at": 1,
-    "sample_title": "HONOR CHOICE Watch 2 Epic GPS AMOLED Smartwatch",
+    "sample_variants": 7,
+    "variants_with_compare_at": 3,
+    "sample_title": "Acer 19.5-Inch Monitor for Office and Home",
     "vertical_hint": "Fashion"
   },
   {
@@ -530,21 +530,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kinaun.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://www.kinaun.com/",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "Nepali Handcrafted Cotton Lunch Bag | Vibrant Pattern Tiffin Box Carrier for Office &#038; School",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "kobieu.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -592,7 +577,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "I'm From Rice Toner 30ml",
+    "sample_title": "I'm From Rice Toner 30ml KPG BEAUTY",
     "vertical_hint": "Beauty"
   },
   {
@@ -603,7 +588,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "I'm From Rice Toner 30ml",
+    "sample_title": "I'm From Rice Toner 30ml KPG BEAUTY",
     "vertical_hint": "Beauty"
   },
   {
@@ -648,7 +633,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Women&#8217;s Bone Pocket Long Coat",
+    "sample_title": "Women&#8217;s Blazer",
     "vertical_hint": "Fashion"
   },
   {
@@ -695,6 +680,23 @@
     "variants_with_compare_at": 0,
     "sample_title": "Blazer with Expandable Flaps",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "maxnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "meesaa.com",
@@ -939,19 +941,19 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "obsessioncosmetics.com",
+    "domain": "onlineit.com.np",
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://obsessioncosmetics.com",
+    "final_url": "https://onlineit.com.np",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#038; Setting Powder -BANANA BREAD 6g",
-    "vertical_hint": "Beauty"
+    "variants_with_compare_at": 3,
+    "sample_title": "HP 14-ep2112wm | Intel Processor N150 | Intel UHD Graphics | 4GB DDR4 RAM | 128GB  Storage | 14″ HD Display | Windows 11 Home",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "primeemarket.com",
@@ -976,7 +978,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Weighted Vest (4 &#038; 5 Kg)",
+    "sample_title": "Weighted Vest (4 &#38; 5 Kg)",
     "vertical_hint": "Fashion"
   },
   {
@@ -1018,8 +1020,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 35,
-    "variants_with_compare_at": 26,
+    "sample_variants": 36,
+    "variants_with_compare_at": 27,
     "sample_title": "Men's Ultra-Soft Angora V-Neck Sweater",
     "vertical_hint": "Fashion"
   },
@@ -1029,9 +1031,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 23,
-    "variants_with_compare_at": 23,
-    "sample_title": "Off White Mul Chanderi Floral Embroidered Straight Suit Set",
+    "sample_variants": 45,
+    "variants_with_compare_at": 45,
+    "sample_title": "Pastel Green Silk Blend Floral & Paisley Printed Straight Kurta Set with Dupatta",
     "vertical_hint": "Fashion"
   },
   {
@@ -1178,7 +1180,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Raga Showstopper Quartz Analog Rose Gold Dial Rose Gold Metal Strap Rectangular Shaped Watch For Women",
+    "sample_title": "Titan Raga Glimmers Rose Gold Dial Metal Strap Analog Watch for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1243,9 +1245,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 15,
-    "variants_with_compare_at": 15,
-    "sample_title": "STOCK-Long-Handle Household Toilet Brush with Base",
+    "sample_variants": 315,
+    "variants_with_compare_at": 315,
+    "sample_title": "STOCK-Men's Ice Silk Breathable Boxer Briefs",
     "vertical_hint": "Fashion"
   },
   {
@@ -1404,6 +1406,20 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "dslrcameranepal.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://dslrcameranepal.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "durbarmart.com",
@@ -1806,24 +1822,10 @@
     "platform": null,
     "notes": [
       "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
+      "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://nvnightvision.com/np",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "onlineit.com.np",
-    "tier": "2",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://onlineit.com.np",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
@@ -2098,7 +2100,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.bigapplenepal.com/",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "LocalBusiness",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2246,20 +2251,6 @@
     ],
     "price_in_html": false,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "dslrcameranepal.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://dslrcameranepal.com/under-construction.html",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "estore.com.np",
@@ -2649,20 +2640,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "swisstimepiecesnepal.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://swisstimepiecesnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "thaili.com.np",
     "tier": "3",
     "platform": null,
@@ -2772,7 +2749,7 @@
     "platform": null,
     "notes": [
       "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
+      "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2847,6 +2824,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "kinaun.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "marknepal.com",
     "tier": "dead",
     "platform": null,
@@ -2855,16 +2842,6 @@
       "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "maxnepal.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "mudita.com.np",
@@ -2895,6 +2872,16 @@
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
     ],
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "obsessioncosmetics.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 304: Not Modified"
+    ],
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "plussizenepal.com",
@@ -2945,6 +2932,16 @@
       "home: URLError: <urlopen error [Errno 111] Connection refused>"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "swisstimepiecesnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 522: <none>"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "thewatchlounge.co",
