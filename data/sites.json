@@ -58,8 +58,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Nepali Tapari Sal Leaf Plates (टपरी) – 22.5 cm, 26.5 cm &#038; 29.5 cm",
+    "variants_with_compare_at": 2,
+    "sample_title": "Handmade Pleated Hobo Bag – Grey Check",
     "vertical_hint": "Fashion"
   },
   {
@@ -151,8 +151,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 7,
-    "variants_with_compare_at": 3,
-    "sample_title": "Acer 19.5-Inch Monitor for Office and Home",
+    "variants_with_compare_at": 4,
+    "sample_title": "Xiaomi 18 Pro Max 5G Dual-Screen Smartphone",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "ARCHER D484SN &#8211; Coffee Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
+    "sample_title": "RIDGE 573SN &#8211; Green Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -223,7 +223,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Shilajit Gummies – Orange Flavor (60 Gummies)",
+    "sample_title": "Red Cherry Pepper Paste 350g",
     "vertical_hint": "Fashion"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Redragon K552RGB-2 Kumara RGB Wired Mechanical Gaming Keyboard",
+    "variants_with_compare_at": 2,
+    "sample_title": "Lenovo Ideapad Slim 3 15IWC11 (Intel Core 7 350 Processor | 16GB RAM | 512GB SSD | Integrated Intel® Graphics | 15.3&#8243; WUXGA Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -473,8 +473,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Optimum Nutrition Gold Standard 100% Whey Protein 1 lb – Double rich chocolate",
+    "variants_with_compare_at": 2,
+    "sample_title": "Pintola Organic Brown Rice Cakes 125g – Multigrain",
     "vertical_hint": "Fitness"
   },
   {
@@ -576,8 +576,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "I'm From Rice Toner 30ml KPG BEAUTY",
+    "variants_with_compare_at": 0,
+    "sample_title": "Arencia Vitamin C Booster Shot Serum with Glutathione, Niacinamide and Vitamin E for Dark Spot Care, Fine Lines & Wrinkles, Glass Skin, Korean Skincare 30ml/1.01 fl.oz",
     "vertical_hint": "Beauty"
   },
   {
@@ -587,8 +587,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "I'm From Rice Toner 30ml KPG BEAUTY",
+    "variants_with_compare_at": 0,
+    "sample_title": "Arencia Vitamin C Booster Shot Serum with Glutathione, Niacinamide and Vitamin E for Dark Spot Care, Fine Lines & Wrinkles, Glass Skin, Korean Skincare 30ml/1.01 fl.oz",
     "vertical_hint": "Beauty"
   },
   {
@@ -682,23 +682,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "maxnepal.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://maxnepal.com.np",
-    "ldjson_types": [
-      "ElectronicsStore"
-    ],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -717,21 +700,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "megashopnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Dreamy World Walking Pad &#8211; 1.75HP Motor &#8211; 10KM/H Speed &#8211; 2 Level Manual Incline",
-    "vertical_hint": "Fitness"
-  },
-  {
     "domain": "mheecha.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -743,7 +711,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Shuffle Backpack",
+    "sample_title": "Archer Backpack",
     "vertical_hint": "Fashion"
   },
   {
@@ -804,9 +772,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 34,
+    "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Raw Silf Tibetal Mala Bags- Small",
+    "sample_title": "Copper Guru Padmasambhava Statue 25\" H",
     "vertical_hint": "Fashion"
   },
   {
@@ -945,11 +913,12 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://onlineit.com.np",
     "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 3,
     "sample_title": "HP 14-ep2112wm | Intel Processor N150 | Intel UHD Graphics | 4GB DDR4 RAM | 128GB  Storage | 14″ HD Display | Windows 11 Home",
@@ -1199,21 +1168,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "tronixspace.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://tronixspace.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Lenovo LOQ 15 Gaming Laptop 2025 Intel Core i5 13450HX | RTX 3050 | 16GB RAM | 512 SSD | 15.6&#8243; FHD (1920&#215;1080)144Hz | | 1 Year warranty display",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "tsarmoire.com",
     "tier": "1",
     "platform": "shopify",
@@ -1245,9 +1199,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 315,
-    "variants_with_compare_at": 315,
-    "sample_title": "STOCK-Men's Ice Silk Breathable Boxer Briefs",
+    "sample_variants": 60,
+    "variants_with_compare_at": 60,
+    "sample_title": "Women Double Sided Woolen Short Coat with Belt",
     "vertical_hint": "Fashion"
   },
   {
@@ -1262,7 +1216,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Polar Fleece Trousers",
+    "sample_title": "Pajama Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -2100,10 +2054,7 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.bigapplenepal.com/",
-    "ldjson_types": [
-      "LocalBusiness",
-      "WebSite"
-    ],
+    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2508,6 +2459,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://megashopnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mishisa.com",
     "tier": "3",
     "platform": "next.js",
@@ -2636,6 +2601,20 @@
       "Store",
       "WebSite"
     ],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "swisstimepiecesnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://swisstimepiecesnepal.com",
+    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2844,6 +2823,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maxnepal.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "mudita.com.np",
     "tier": "dead",
     "platform": null,
@@ -2934,16 +2923,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "swisstimepiecesnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "thewatchlounge.co",
     "tier": "dead",
     "platform": null,
@@ -2952,5 +2931,15 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "tronixspace.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 522: <none>"
+    ],
+    "vertical_hint": "Electronics"
   }
 ]
