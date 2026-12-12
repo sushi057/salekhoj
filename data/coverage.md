@@ -1,13 +1,13 @@
 # SaleKhoj coverage report
 
-Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never hand-edit.
+Generated 2026-12-12T15:01:33Z from a live run of `build.sh`. Regenerate, never hand-edit.
 
-- **9745 deals** kept from **51/211** contributing domains
-  - Fashion: 5276
-  - Electronics: 2297
-  - Beauty: 2021
-  - Fitness: 151
-- **160 domains yielded zero** deals
+- **10604 deals** kept from **52/211** contributing domains
+  - Fashion: 6227
+  - Electronics: 2148
+  - Beauty: 2067
+  - Fitness: 162
+- **159 domains yielded zero** deals
 
 ## Per-domain
 
@@ -38,7 +38,7 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | bonjournp.com | Beauty | 1 | woocommerce-store-api | - / NPR | 1003 | 931 | 72 | - |
 | brightsupplements.store | Fitness | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | brocadeofficial.com | Fashion | 1 | shopify | - | 0 | 0 | 0 | feed OK but zero discounts right now |
-| brother-mart.com | Fashion | 1 | shopify | NP / NPR | 556 | 523 | 33 | - |
+| brother-mart.com | Fashion | 1 | shopify | NP / NPR | 559 | 526 | 33 | - |
 | calibershoes.com | Fashion | 1 | woocommerce-store-api | - / NPR | 63 | 63 | 0 | - |
 | caravan.com.np | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | caretobeauty.com | Beauty | dead | - | - | 0 | 0 | 0 | dead/unreachable |
@@ -66,15 +66,15 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | elevelingerie.com | Fashion | 1 | woocommerce-store-api | - / NPR | 18 | 8 | 10 | - |
 | epharmacy.com.np | Beauty | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | estore.com.np | Electronics | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
-| evanmens.com | Fashion | 2 | - | NP / NPR | 21 | 19 | 2 | - |
-| evewomens.com | Fashion | 2 | - | NP / NPR | 22 | 18 | 4 | - |
+| evanmens.com | Fashion | 2 | - | NP / NPR | 28 | 25 | 3 | - |
+| evewomens.com | Fashion | 2 | - | NP / NPR | 15 | 15 | 0 | - |
 | evostore.com.np | Electronics | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | exortstore.com | Electronics | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
-| eyemartnepal.com | Fashion | dead | - | - | 0 | 0 | 0 | dead/unreachable |
+| eyemartnepal.com | Fashion | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | fashionlagoon.com | Fashion | 1 | woocommerce-store-api | - / NPR | 223 | 223 | 0 | - |
 | fatafatsewa.com | Electronics | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
-| firstaidnepal.com | Electronics | 2 | - | NP / NPR | 128 | 35 | 93 | - |
-| fitlifetraders.com | Fitness | 2 | - | NP / NPR | 1 | 0 | 1 | deals found but none in tracked verticals (dropped as other/unclassified) |
+| firstaidnepal.com | Electronics | 2 | - | NP / NPR | 127 | 34 | 93 | - |
+| fitlifetraders.com | Fitness | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | fitspectrumnepal.com | Fitness | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | folkbazar.com | Fashion | 1 | shopify | IN / INR | 486 | 0 | 0 | not Nepal-based (country=IN) |
 | foreveryng.com | Beauty | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
@@ -118,7 +118,7 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | karmanepalcrafts.com | Fashion | 1 | shopify | US / USD | 874 | 0 | 0 | not Nepal-based (country=US) |
 | kathmanduclothing.com | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | kbeautynp.com | Beauty | 2 | next.js | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
-| khudra.com.np | Electronics | 2 | - | NP / NPR | 4 | 2 | 2 | - |
+| khudra.com.np | Electronics | 2 | - | NP / NPR | 1 | 0 | 1 | deals found but none in tracked verticals (dropped as other/unclassified) |
 | kinaun.com | Electronics | dead | - | - | 0 | 0 | 0 | dead/unreachable |
 | kobieu.com | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
 | kokroma.com | Fashion | 1 | shopify | NP / NPR | 1 | 1 | 0 | - |
@@ -137,7 +137,7 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | makuratech.com | Electronics | 2 | opencart | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | marknepal.com | Fashion | dead | - | - | 0 | 0 | 0 | dead/unreachable |
 | marsyangde.com | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
-| maxnepal.com.np | Electronics | dead | - | - | 0 | 0 | 0 | dead/unreachable |
+| maxnepal.com.np | Electronics | 1 | woocommerce-store-api | - / NPR | 43 | 42 | 1 | - |
 | meesaa.com | Fashion | 1 | woocommerce-store-api | - / NPR | 765 | 753 | 12 | - |
 | megashopnepal.com | Fitness | 3 | woocommerce | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | mheecha.com | Fashion | 1 | woocommerce-store-api | - / NPR | 3 | 0 | 3 | deals found but none in tracked verticals (dropped as other/unclassified) |
@@ -159,11 +159,11 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | nepalitshirt.com | Fashion | 1 | woocommerce-store-api | - / NPR | 10 | 7 | 3 | - |
 | nepalknittingwear.com | Fashion | 1 | woocommerce-store-api | - / USD | 54 | 0 | 0 | non-NPR currency |
 | nepalvisitors.com | Fashion | 1 | woocommerce-store-api | - / USD | 35 | 0 | 0 | non-NPR currency |
-| nephot.com | Fashion | 3 | woocommerce | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
+| nephot.com | Fashion | 1 | woocommerce-store-api | - / NPR | 809 | 407 | 402 | - |
 | nepkids.com | Fashion | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | nepmart.com | Fashion | 1 | shopify | AU / AUD | 96 | 0 | 0 | not Nepal-based (country=AU) |
 | neshop.com.np | Fitness | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
-| neunomads.com | Fashion | 1 | shopify | US / USD | 55 | 0 | 0 | not Nepal-based (country=US) |
+| neunomads.com | Fashion | 1 | shopify | US / USD | 54 | 0 | 0 | not Nepal-based (country=US) |
 | newmew.com | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
 | nightvision.com.np | Electronics | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | nktmen.com | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
@@ -199,7 +199,7 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | sublime.boutique | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
 | suitnepal.com | Fashion | 2 | wordpress | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | suluxcentre.com | Fashion | 2 | - | NP / NPR | 51 | 11 | 40 | - |
-| swisstimepiecesnepal.com | Fashion | dead | - | - | 0 | 0 | 0 | dead/unreachable |
+| swisstimepiecesnepal.com | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | swodeshi.com | Fashion | 1 | woocommerce-store-api | - / NPR | 9 | 7 | 2 | - |
 | thaili.com.np | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | thebrandnepal.com | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
@@ -213,11 +213,11 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 | thriftstorenepal.com | Fashion | 2 | - | - | 0 | 0 | 0 | no sitemap, or no page carried both a structured price and a struck original |
 | titannepal.com | Fashion | 1 | shopify | - | 0 | 0 | 0 | feed OK but zero discounts right now |
 | tnnleather.com | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
-| tronixspace.com | Electronics | 1 | woocommerce-store-api | - / NPR | 254 | 218 | 36 | - |
-| tsarmoire.com | Fashion | 3 | next.js | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
+| tronixspace.com | Electronics | 1 | woocommerce-store-api | - / NPR | 255 | 219 | 36 | - |
+| tsarmoire.com | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | tshirtnepal.com | Fashion | 3 | - | - | 0 | 0 | 0 | JS-rendered or blocking (tier 3, extractor not built) |
 | tshirtnepal.com.np | Fashion | 1 | woocommerce-store-api | - | 0 | 0 | 0 | feed OK but zero discounts right now |
-| tudoholic.com | Fashion | 1 | shopify | NP / NPR | 2889 | 2422 | 467 | - |
+| tudoholic.com | Fashion | 1 | shopify | NP / NPR | 2975 | 2828 | 147 | - |
 | ufonepal.com | Fashion | 1 | woocommerce-store-api | - / NPR | 48 | 48 | 0 | - |
 | vitaminepal.com | Fitness | 2 | wordpress | NP / NPR | 19 | 12 | 7 | - |
 | woven-nepal.com | Fashion | 1 | shopify | DE / EUR | 55 | 0 | 0 | not Nepal-based (country=DE) |
@@ -229,11 +229,11 @@ Generated 2026-12-11T15:23:29Z from a live run of `build.sh`. Regenerate, never 
 
 Where the next engineering effort pays off.
 
-- **JS-rendered or blocking (tier 3, extractor not built)** (51): affordablethriftstorenepal.com, agantraders.com, aroannepal.com, babyshopnepal.com, beautynepalshop.com, bigapplenepal.com, brightsupplements.store, caravan.com.np, citystorenepal.com, clothesnepal.com, craftnepal.com, creativehandnepal.com, dealayo.com, dermaconceptnepal.com, dietnepal.com, dihho.com, estore.com.np, fitspectrumnepal.com, foreveryng.com, gahanastores.com, gnextcom.com, gorkhaathletic.com, gym-experts.com, hamroshringar.com, hempplanetnepal.com, hubanepal.com, humanfitcraft.com, instylenepal.com, itechstore.com.np, jhoomkanepal.com, kathmanduclothing.com, ktmcty.com, lacosmeticsnepal.com, megashopnepal.com, mishisa.com, mobilemandu.com, mystorenepal.com, nepalcan.com, nephot.com, onin.com.np, panchakanyamobile.com.np, purnaa.com, regencywatch.com.np, shoesnpl.com, thaili.com.np, thebrandnepal.com, thebuzznepal.com, thriftmandu.com, tsarmoire.com, tshirtnepal.com, yara.com.np
-- **dead/unreachable** (24): allureinternational.com.np, basemark.com.np, bishrom.com, caretobeauty.com, choicemandu.com, eyemartnepal.com, gndgadgets.com, imartnepal.com, itti.com.np, juju-wears.com, kapadaa.com, kinaun.com, marknepal.com, maxnepal.com.np, mudita.com.np, naviforce-watch.com, nepalfitness.com, plussizenepal.com, queensclosetnepal.com, sastoprint.com, skmeinepal.com, solehex.com, swisstimepiecesnepal.com, thewatchlounge.co
-- **deals found but none in tracked verticals (dropped as other/unclassified)** (4): fitlifetraders.com, ganapatijewellers.com, mheecha.com, mydermaearth.com
+- **JS-rendered or blocking (tier 3, extractor not built)** (51): affordablethriftstorenepal.com, agantraders.com, aroannepal.com, babyshopnepal.com, beautynepalshop.com, bigapplenepal.com, brightsupplements.store, caravan.com.np, citystorenepal.com, clothesnepal.com, craftnepal.com, creativehandnepal.com, dealayo.com, dermaconceptnepal.com, dietnepal.com, dihho.com, estore.com.np, fitspectrumnepal.com, foreveryng.com, gahanastores.com, gnextcom.com, gorkhaathletic.com, gym-experts.com, hamroshringar.com, hempplanetnepal.com, hubanepal.com, humanfitcraft.com, instylenepal.com, itechstore.com.np, jhoomkanepal.com, kathmanduclothing.com, ktmcty.com, lacosmeticsnepal.com, megashopnepal.com, mishisa.com, mobilemandu.com, mystorenepal.com, nepalcan.com, onin.com.np, panchakanyamobile.com.np, purnaa.com, regencywatch.com.np, shoesnpl.com, swisstimepiecesnepal.com, thaili.com.np, thebrandnepal.com, thebuzznepal.com, thriftmandu.com, tsarmoire.com, tshirtnepal.com, yara.com.np
+- **dead/unreachable** (21): allureinternational.com.np, basemark.com.np, bishrom.com, caretobeauty.com, choicemandu.com, gndgadgets.com, imartnepal.com, itti.com.np, juju-wears.com, kapadaa.com, kinaun.com, marknepal.com, mudita.com.np, naviforce-watch.com, nepalfitness.com, plussizenepal.com, queensclosetnepal.com, sastoprint.com, skmeinepal.com, solehex.com, thewatchlounge.co
+- **deals found but none in tracked verticals (dropped as other/unclassified)** (4): ganapatijewellers.com, khudra.com.np, mheecha.com, mydermaearth.com
 - **feed OK but zero discounts right now** (18): brocadeofficial.com, clothinginnepal.com, dronestorenepal.com, humttonepal.com, kallistodesignsnepal.com, kobieu.com, koselly.com, marsyangde.com, nepaliculturalhouse.com, newmew.com, nktmen.com, samayawatch.com, sublime.boutique, theprintfactorynepal.com, theyogibands.com, titannepal.com, tnnleather.com, tshirtnepal.com.np
-- **no sitemap, or no page carried both a structured price and a struck original** (37): alamtech.com.np, aoneleathercraft.com, beautyhubnepal.com, beautynpl.com, chasmahub.com, dreamskinnepal.com, dslrcameranepal.com, durbarmart.com, ekjor.com, epharmacy.com.np, evostore.com.np, exortstore.com, fatafatsewa.com, fragrancenepal.com, gadgetsinnepal.com.np, giftmandu.com, godamonline.com, goldstarshoes.com, hardwarepasal.com, healme.com.np, kbeautynp.com, koreanbeautypoint.com, lookscart.com, makuratech.com, nagmani.com.np, neostore.com.np, nepkids.com, neshop.com.np, nightvision.com.np, qualitycomputer.com.np, rhino-leathers.com, sajiloshop.com.np, socheko.com, suitnepal.com, thekickersnepal.com, thriftko.com, thriftstorenepal.com
+- **no sitemap, or no page carried both a structured price and a struck original** (39): alamtech.com.np, aoneleathercraft.com, beautyhubnepal.com, beautynpl.com, chasmahub.com, dreamskinnepal.com, dslrcameranepal.com, durbarmart.com, ekjor.com, epharmacy.com.np, evostore.com.np, exortstore.com, eyemartnepal.com, fatafatsewa.com, fitlifetraders.com, fragrancenepal.com, gadgetsinnepal.com.np, giftmandu.com, godamonline.com, goldstarshoes.com, hardwarepasal.com, healme.com.np, kbeautynp.com, koreanbeautypoint.com, lookscart.com, makuratech.com, nagmani.com.np, neostore.com.np, nepkids.com, neshop.com.np, nightvision.com.np, qualitycomputer.com.np, rhino-leathers.com, sajiloshop.com.np, socheko.com, suitnepal.com, thekickersnepal.com, thriftko.com, thriftstorenepal.com
 - **non-NPR currency** (8): amaghar.com, bhutib.com, gurkhawatch.com, handicraftsinnepal.com, hempinnepal.com, himalayanbagshop.com, nepalknittingwear.com, nepalvisitors.com
 - **not Nepal-based (country=AU)** (1): nepmart.com
 - **not Nepal-based (country=DE)** (2): nepacrafts.com, woven-nepal.com

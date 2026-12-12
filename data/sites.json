@@ -7,7 +7,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Air Jordan 1 Low",
+    "sample_title": "Stussy Dice Pigment Dyed T-Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -18,7 +18,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Air Jordan 1 Low",
+    "sample_title": "Stussy Dice Pigment Dyed T-Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -58,8 +58,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Handmade Pleated Hobo Bag – Grey Check",
+    "variants_with_compare_at": 1,
+    "sample_title": "Saral Shree Swasthani Bratakatha",
     "vertical_hint": "Fashion"
   },
   {
@@ -152,7 +152,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "HAVIT PB5223 5000mAh Magnetic Wireless Power Bank",
+    "sample_title": "Redragon GW600 720p HD Webcam with Stereo Microphones",
     "vertical_hint": "Fashion"
   },
   {
@@ -182,7 +182,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Custom Thai Fisherman Trousers Wholesale | Private Labeling and Worldwide Shipping",
+    "sample_title": "Wholesale Unisex Boho Festival Patchwork Cotton Jacket with Razor Cut and Block Print",
     "vertical_hint": "Fashion"
   },
   {
@@ -667,6 +667,24 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maxnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
+    ],
+    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -820,6 +838,23 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Baba Adventure Tourist Bus",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "nephot.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://nephot.com",
+    "ldjson_types": [
+      "OnlineStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Electric Baby Nail Trimmer and Gentle Nail Care Tool for Newborns",
     "vertical_hint": "Fashion"
   },
   {
@@ -1161,7 +1196,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 4,
-    "sample_title": "Redragon H888 Luce Wireless Gaming Headphone",
+    "sample_title": "Redragon K688GB-RGB-PRO Wireless Mechanical Keyboard",
     "vertical_hint": "Electronics"
   },
   {
@@ -1185,9 +1220,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 56,
-    "variants_with_compare_at": 56,
-    "sample_title": "Women's Floral Lace Collar Fleece Lined Top",
+    "sample_variants": 26,
+    "variants_with_compare_at": 26,
+    "sample_title": "Men Colourblocked PU Sneakers, Olive",
     "vertical_hint": "Fashion"
   },
   {
@@ -1464,6 +1499,25 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "eyemartnepal.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://lagatamaulavermuteria.com/contacte/",
+    "ldjson_types": [
+      "BreadcrumbList",
+      "FAQPage",
+      "OfferCatalog",
+      "Product"
+    ],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "fatafatsewa.com",
     "tier": "2",
     "platform": null,
@@ -1615,7 +1669,7 @@
     "tier": "2",
     "platform": "next.js",
     "notes": [
-      "products.json: TimeoutError",
+      "products.json: JSONDecodeError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -2514,22 +2568,6 @@
     "vertical_hint": "Fitness"
   },
   {
-    "domain": "nephot.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://nephot.com",
-    "ldjson_types": [
-      "OnlineStore"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "onin.com.np",
     "tier": "3",
     "platform": null,
@@ -2604,6 +2642,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "swisstimepiecesnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://swisstimepiecesnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "thaili.com.np",
     "tier": "3",
     "platform": null,
@@ -2662,9 +2714,9 @@
   {
     "domain": "tsarmoire.com",
     "tier": "3",
-    "platform": "next.js",
+    "platform": null,
     "notes": [
-      "products.json: TimeoutError",
+      "products.json: HTTPError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -2752,16 +2804,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "eyemartnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
@@ -2830,16 +2872,6 @@
       "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "maxnepal.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "mudita.com.np",
@@ -2920,16 +2952,6 @@
       "home: URLError: <urlopen error [Errno 111] Connection refused>"
     ],
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "swisstimepiecesnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "thewatchlounge.co",
