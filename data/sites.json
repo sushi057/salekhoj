@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
+    "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Stussy Dice Pigment Dyed T-Shirt",
+    "sample_title": "Columbia Men's Fast Trek™ Fleece Vest",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
+    "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Stussy Dice Pigment Dyed T-Shirt",
+    "sample_title": "Columbia Men's Fast Trek™ Fleece Vest",
     "vertical_hint": "Fashion"
   },
   {
@@ -59,7 +59,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "Saral Shree Swasthani Bratakatha",
+    "sample_title": "Aago Raharko by Nripesh Upreti – (आगो रहरको) Nepali Ghazal Book",
     "vertical_hint": "Fashion"
   },
   {
@@ -130,7 +130,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "NAAP Reju Core 4.0 Cream &#8211; Skin soothing, Barrier Strengthening (50ml)",
+    "sample_title": "Medicube Collagen Lifting Mask &#8211; 27g",
     "vertical_hint": "Beauty"
   },
   {
@@ -141,7 +141,7 @@
     "sample_products": 5,
     "sample_variants": 24,
     "variants_with_compare_at": 0,
-    "sample_title": "CYBER DOLL ZIPUP",
+    "sample_title": "DRAGON SLEEVE BEIGE",
     "vertical_hint": "Fashion"
   },
   {
@@ -443,8 +443,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Lenovo Ideapad Slim 3 15IWC11 (Intel Core 7 350 Processor | 16GB RAM | 512GB SSD | Integrated Intel® Graphics | 15.3&#8243; WUXGA Display)",
+    "variants_with_compare_at": 3,
+    "sample_title": "Asus Vivobook 15 M1502N (AMD Ryzen 7 170 Processor | 8GB DDR5 RAM | 512GB SSD | AMD Radeon Graphics | Backlit Keyboard | 15.6″ FHD Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -538,8 +538,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 52,
-    "variants_with_compare_at": 28,
+    "sample_variants": 53,
+    "variants_with_compare_at": 29,
     "sample_title": "Kids Pillow 1Y Plus",
     "vertical_hint": "Fashion"
   },
@@ -652,6 +652,23 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "marknepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://www.marknepal.com/",
+    "ldjson_types": [
+      "BreadcrumbList"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Vacuum Storage Space Saver Bags in nepal",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "marsyangde.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -667,24 +684,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "maxnepal.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://maxnepal.com.np",
-    "ldjson_types": [
-      "ElectronicsStore"
-    ],
-    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -698,8 +697,8 @@
     ],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "CH-430 &#8211; Minimalist Everyday Dainty Bar Chain in Sleek Gold Plated Finish",
+    "variants_with_compare_at": 0,
+    "sample_title": "RI-434 &#8211; Dainty Adjustable Dual Blossom Finger Ring for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -742,21 +741,6 @@
     "variants_with_compare_at": 0,
     "sample_title": "Eraderm Moisturising Lotion",
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "navigate.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://navigate.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "nenepal.com",
@@ -937,8 +921,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "HP 14-ep2112wm | Intel Processor N150 | Intel UHD Graphics | 4GB DDR4 RAM | 128GB  Storage | 14″ HD Display | Windows 11 Home",
+    "variants_with_compare_at": 4,
+    "sample_title": "Lenovo ThinkCentre M70q Gen 5 Tiny Desktop | Core i5-14500T Processor | Intel UHD Graphics 770 | 8GB DDR5 RAM | 512GB NVMe SSD | Windows 11 Pro(With Lenovo Monitor D19 19-inch)",
     "vertical_hint": "Electronics"
   },
   {
@@ -1195,8 +1179,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Redragon K688GB-RGB-PRO Wireless Mechanical Keyboard",
+    "variants_with_compare_at": 5,
+    "sample_title": "Redragon H260 HYLAS RGB Black Gaming Headphone",
     "vertical_hint": "Electronics"
   },
   {
@@ -1220,9 +1204,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 26,
-    "variants_with_compare_at": 26,
-    "sample_title": "Men Colourblocked PU Sneakers, Olive",
+    "sample_variants": 37,
+    "variants_with_compare_at": 37,
+    "sample_title": "STOCK-The Zayouge \"Aura-Stream\" 2026 – Professional E-Sports & Live",
     "vertical_hint": "Fashion"
   },
   {
@@ -1282,8 +1266,8 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
+      "products.json: URLError",
+      "wc-store-api: URLError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://alamtech.com.np",
@@ -2554,6 +2538,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "navigate.com.np",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: TimeoutError",
+      "wc-store-api: TimeoutError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "nepalcan.com",
     "tier": "3",
     "platform": null,
@@ -2864,14 +2862,14 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "marknepal.com",
+    "domain": "maxnepal.com.np",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "home: URLError: <urlopen error [Errno -5] No address associated with hostname>"
     ],
-    "vertical_hint": "Fashion"
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "mudita.com.np",
