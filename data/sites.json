@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
+    "sample_variants": 14,
     "variants_with_compare_at": 0,
-    "sample_title": "Columbia Men's Fast Trek™ Fleece Vest",
+    "sample_title": "Columbia Trailborne™ Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
+    "sample_variants": 14,
     "variants_with_compare_at": 0,
-    "sample_title": "Columbia Men's Fast Trek™ Fleece Vest",
+    "sample_title": "Columbia Trailborne™ Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -27,9 +27,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 45,
+    "sample_variants": 41,
     "variants_with_compare_at": 5,
-    "sample_title": "Men's Comfortable EVA Slides with Textured Wide Strap",
+    "sample_title": "Men's Striped Comfort Slides with Soft Cushioned EVA Footbed",
     "vertical_hint": "Fashion"
   },
   {
@@ -70,7 +70,7 @@
     "sample_products": 5,
     "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "WAGOROMO - Haori Jacket",
+    "sample_title": "Japanese Cherry Blossom Fuji Tenugui Towel",
     "vertical_hint": "Fashion"
   },
   {
@@ -100,23 +100,8 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Namdroling Tibetan Vegan Incense, Golden Temple",
+    "sample_title": "Five Dzambhala Thangka, Tibetan God of Wealth (Dzambhala Rig Nga)",
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "bigbyte.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://bigbyte.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Apple MacBook Pro 16-inch M5 Pro 24GB RAM 1TB SSD",
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "bonjournp.com",
@@ -130,7 +115,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Medicube Collagen Lifting Mask &#8211; 27g",
+    "sample_title": "Bath &amp; Body works Perfect In Pink Fine Fragrance Mist &#8211; 236ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -150,9 +135,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Redragon GW600 720p HD Webcam with Stereo Microphones",
+    "sample_variants": 16,
+    "variants_with_compare_at": 16,
+    "sample_title": "JBL Flip 7 Waterproof Portable Bluetooth Speaker",
     "vertical_hint": "Fashion"
   },
   {
@@ -223,7 +208,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Red Cherry Pepper Paste 350g",
+    "sample_title": "Ganesh & Lakshmi Idol Set – 4 Inch",
     "vertical_hint": "Fashion"
   },
   {
@@ -443,8 +428,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Lenovo Legion 5 15AHP10  (AMD Ryzen 7 260 Processor | 16GB RAM | 512GB SSD | NVIDIA® GeForce RTX 5060 8GB Graphics | White Backlit | 15.3″ WUXGA 165Hz IPS Display)",
+    "variants_with_compare_at": 1,
+    "sample_title": "Canon imageRUNNER 2224N II (A3 Monochrome Laser Multifunctional)",
     "vertical_hint": "Electronics"
   },
   {
@@ -486,6 +471,21 @@
     "sample_variants": 40,
     "variants_with_compare_at": 0,
     "sample_title": "GoldStar KODA Casual Sneakers For Men GS195",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "kallistodesignsnepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://kallistodesignsnepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Scalloped Stole",
     "vertical_hint": "Fashion"
   },
   {
@@ -547,7 +547,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Minimalist Fluid SPF 50 Sunscreen for Daily Sun Protection",
+    "sample_title": "Minimalist 0.3% Ceramide Moisturizing Cream For Barrier Repair & Deep Moisturization",
     "vertical_hint": "Beauty"
   },
   {
@@ -558,7 +558,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Minimalist Fluid SPF 50 Sunscreen for Daily Sun Protection",
+    "sample_title": "Minimalist 0.3% Ceramide Moisturizing Cream For Barrier Repair & Deep Moisturization",
     "vertical_hint": "Beauty"
   },
   {
@@ -587,8 +587,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "Acer Aspire One-A114-43-AMD Ryzen™ 3 7320U/8GB RAM LPDDR5/512GB SSD/14.1″ HD/Windows 11 Home (SILVER)",
+    "variants_with_compare_at": 5,
+    "sample_title": "ASUS V16-V3607VJ Gaming-Intel® Core 5 210H Series 2/16GB RAM DDR5/512GB SSD/16&#8243; WUXGA 144Hz/NVIDIA® GeForce® RTX 3050 6GB/Backlit Keyboard/Windows 11 Home (Black)",
     "vertical_hint": "Electronics"
   },
   {
@@ -693,10 +693,7 @@
       "products.json: HTTPError"
     ],
     "final_url": "https://meesaa.com",
-    "ldjson_types": [
-      "Organization",
-      "WebSite"
-    ],
+    "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
@@ -778,7 +775,7 @@
     "sample_products": 5,
     "sample_variants": 7,
     "variants_with_compare_at": 0,
-    "sample_title": "Dalai Lama Pocket Wall Hanging",
+    "sample_title": "Antique Style Fully Gold Plated Masterarts GreenTara Statue",
     "vertical_hint": "Fashion"
   },
   {
@@ -894,7 +891,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Limitless Metal Brown Sunglass",
+    "sample_title": "Newmew Blue Silver Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -913,19 +910,20 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "obsessioncosmetics.com",
+    "domain": "onlineit.com.np",
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError"
     ],
-    "final_url": "https://obsessioncosmetics.com",
+    "final_url": "https://onlineit.com.np",
     "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#38; Setting Powder -BANANA BREAD 6g",
-    "vertical_hint": "Beauty"
+    "variants_with_compare_at": 4,
+    "sample_title": "Acer TravelMate P4 14 544Q | Ultra 5 225U Processor | Intel Integrated Graphics | 16GB DDR5 RAM | 512GB  NVMe SSD | 14″ WUXGA IPS Display | Windows 11 | Backlit Keyboard",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "primeemarket.com",
@@ -983,7 +981,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Diamond Bangles &#8211; DB286",
+    "sample_title": "Diamond Pendant &#8211; DPSP5727",
     "vertical_hint": "Fashion"
   },
   {
@@ -1055,6 +1053,21 @@
     "variants_with_compare_at": 0,
     "sample_title": "Sky Blue Jacquard Silk Kurta Payjama Koti & Saree Couple Set",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "skinknepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://skinknepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Manyo Pure Soybean Cleansing Foam 160ml",
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "sparshaclothing.com",
@@ -1137,7 +1150,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Raga Glimmers Rose Gold Dial Metal Strap Analog Watch for Women",
+    "sample_title": "Titan Karishma Zing Quartz Analog Blue Dial Stainless Steel Strap Watch for Men",
     "vertical_hint": "Fashion"
   },
   {
@@ -1191,9 +1204,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
-    "variants_with_compare_at": 16,
-    "sample_title": "STOCK-3-in-1 Breakfast Machine Toaster Steam Oven Multifunction",
+    "sample_variants": 36,
+    "variants_with_compare_at": 36,
+    "sample_title": "Leopard Print Lightweight Scarf Shawl",
     "vertical_hint": "Fashion"
   },
   {
@@ -1282,7 +1295,7 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "beautynpl.com",
+    "domain": "beautyhubnepal.com",
     "tier": "2",
     "platform": null,
     "notes": [
@@ -1290,10 +1303,38 @@
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
+    "final_url": "https://beautyhubnepal.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "beautynpl.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: TimeoutError",
+      "wc-store-api: JSONDecodeError"
+    ],
     "final_url": "https://www.beautynpl.com/",
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://choicemandu.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "cplanetnp.com",
@@ -1765,20 +1806,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "onlineit.com.np",
-    "tier": "2",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://onlineit.com.np",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "qualitycomputer.com.np",
     "tier": "2",
     "platform": null,
@@ -2114,6 +2141,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "chasmahub.com",
+    "tier": "3",
+    "platform": "nuxt/vue",
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://chasmahub.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "citystorenepal.com",
     "tier": "3",
     "platform": null,
@@ -2305,6 +2346,20 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "gorkhaathletic.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://gorkhaathletic.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "gym-experts.com",
     "tier": "3",
     "platform": null,
@@ -2331,26 +2386,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "hempplanetnepal.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://hempplanetnepal.com",
-    "ldjson_types": [
-      "BreadcrumbList",
-      "FAQPage",
-      "OnlineBusiness",
-      "Organization",
-      "VideoObject"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "hubanepal.com",
@@ -2719,14 +2754,14 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "beautyhubnepal.com",
+    "domain": "bigbyte.com.np",
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
+      "products.json: TimeoutError",
+      "home: TimeoutError: The read operation timed out"
     ],
-    "vertical_hint": "Beauty"
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "bishrom.com",
@@ -2749,26 +2784,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "chasmahub.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "choicemandu.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
@@ -2779,12 +2794,12 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "gorkhaathletic.com",
+    "domain": "hempplanetnepal.com",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error timed out>"
+      "home: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2815,16 +2830,6 @@
     "notes": [
       "products.json: URLError",
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "kallistodesignsnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2879,6 +2884,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "obsessioncosmetics.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "plussizenepal.com",
     "tier": "dead",
     "platform": null,
@@ -2907,16 +2922,6 @@
       "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "skinknepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-    ],
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "skmeinepal.com",
