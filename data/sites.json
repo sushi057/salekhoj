@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 14,
+    "sample_variants": 17,
     "variants_with_compare_at": 0,
-    "sample_title": "Columbia Trailborne™ Jacket",
+    "sample_title": "Uniqlo Fleece Button-Up Pullover",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 14,
+    "sample_variants": 17,
     "variants_with_compare_at": 0,
-    "sample_title": "Columbia Trailborne™ Jacket",
+    "sample_title": "Uniqlo Fleece Button-Up Pullover",
     "vertical_hint": "Fashion"
   },
   {
@@ -114,8 +114,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Bath &amp; Body works Perfect In Pink Fine Fragrance Mist &#8211; 236ml",
+    "variants_with_compare_at": 0,
+    "sample_title": "Intima Red Perfume By Pendora Scents EDP &#8211; 100ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -135,9 +135,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
-    "variants_with_compare_at": 16,
-    "sample_title": "JBL Flip 7 Waterproof Portable Bluetooth Speaker",
+    "sample_variants": 21,
+    "variants_with_compare_at": 21,
+    "sample_title": "Redragon 4K Webcam with Autofocus and Privacy Cover",
     "vertical_hint": "Fashion"
   },
   {
@@ -152,7 +152,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "RIDGE 573SN &#8211; Green Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
+    "sample_title": "RIDGE 573SN &#8211; Navy Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Wholesale Unisex Boho Festival Patchwork Cotton Jacket with Razor Cut and Block Print",
+    "sample_title": "Bohemian Patchwork Dungarees – 100% Cotton Festival Wear",
     "vertical_hint": "Fashion"
   },
   {
@@ -269,8 +269,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Shangrila Pack Of 2 Cotton Printed T-Shirts For Men-Blue/White",
+    "variants_with_compare_at": 1,
+    "sample_title": "DKN-hkfk5w",
     "vertical_hint": "Fashion"
   },
   {
@@ -279,9 +279,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Jhola for Lama, Monk",
+    "sample_variants": 13,
+    "variants_with_compare_at": 13,
+    "sample_title": "Antique Bell Wind Chime",
     "vertical_hint": "Fashion"
   },
   {
@@ -429,7 +429,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "Canon imageRUNNER 2224N II (A3 Monochrome Laser Multifunctional)",
+    "sample_title": "Acer Nitro V16 AI ANV16 (AMD Ryzen 7 260 Processor | 16GB RAM | 512GB NVMe SSD |  NVIDIA RTX 4050 6GB Graphics | 16″ WUXGA IPS 180Hz Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -523,9 +523,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 53,
-    "variants_with_compare_at": 29,
-    "sample_title": "Kids Pillow 1Y Plus",
+    "sample_variants": 37,
+    "variants_with_compare_at": 11,
+    "sample_title": "Kokroma Teddy – Upcycled Cotton Plush Toy",
     "vertical_hint": "Fashion"
   },
   {
@@ -604,21 +604,6 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Women&#8217;s Blazer",
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "maayus.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: JSONDecodeError"
-    ],
-    "final_url": "https://www.maayus.com/",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Baby Casual Lace-Up Sneakers",
     "vertical_hint": "Fashion"
   },
   {
@@ -775,7 +760,7 @@
     "sample_products": 5,
     "sample_variants": 7,
     "variants_with_compare_at": 0,
-    "sample_title": "Antique Style Fully Gold Plated Masterarts GreenTara Statue",
+    "sample_title": "Masterarts Handpainted Achi Chokyi Drolma Statue 11.5\"H",
     "vertical_hint": "Fashion"
   },
   {
@@ -910,22 +895,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "onlineit.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://onlineit.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Acer TravelMate P4 14 544Q | Ultra 5 225U Processor | Intel Integrated Graphics | 16GB DDR5 RAM | 512GB  NVMe SSD | 14″ WUXGA IPS Display | Windows 11 | Backlit Keyboard",
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "primeemarket.com",
     "tier": "1",
     "platform": "shopify",
@@ -981,7 +950,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Diamond Pendant &#8211; DPSP5727",
+    "sample_title": "Men Diamond Rings &#8211; DGR2332",
     "vertical_hint": "Fashion"
   },
   {
@@ -1204,9 +1173,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 36,
-    "variants_with_compare_at": 36,
-    "sample_title": "Leopard Print Lightweight Scarf Shawl",
+    "sample_variants": 132,
+    "variants_with_compare_at": 132,
+    "sample_title": "STOCK-Men’s 2025 Spring Casual Sports Suit Two-Piece Loose Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -1221,7 +1190,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "UFO Polar Fleece Jacket",
+    "sample_title": "UFO Zip Collared Sweatshirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -1295,26 +1264,12 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "beautyhubnepal.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://beautyhubnepal.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "beautynpl.com",
     "tier": "2",
     "platform": null,
     "notes": [
       "products.json: HTTPError",
-      "wc-store-api: TimeoutError",
+      "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.beautynpl.com/",
@@ -1323,18 +1278,18 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "choicemandu.com",
+    "domain": "bigbyte.com.np",
     "tier": "2",
-    "platform": "opencart",
+    "platform": "woocommerce",
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: HTTPError"
     ],
-    "final_url": "https://choicemandu.com",
+    "final_url": "https://bigbyte.com.np",
     "ldjson_types": [],
     "price_in_html": true,
-    "vertical_hint": "Fashion"
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "cplanetnp.com",
@@ -2078,6 +2033,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "beautyhubnepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://beautyhubnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "beautynepalshop.com",
     "tier": "3",
     "platform": "opencart",
@@ -2217,7 +2186,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: TimeoutError"
     ],
     "final_url": "https://dealayo.com",
     "ldjson_types": [],
@@ -2444,6 +2413,22 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "itti.com.np",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://itti.com.np",
+    "ldjson_types": [
+      "ComputerStore"
+    ],
+    "price_in_html": false,
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "jhoomkanepal.com",
     "tier": "3",
     "platform": null,
@@ -2454,24 +2439,6 @@
     ],
     "final_url": "https://jhoomkanepal.com",
     "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "kathmanduclothing.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://kathmanduclothing.com",
-    "ldjson_types": [
-      "Organization",
-      "WebPage",
-      "WebSite"
-    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2754,16 +2721,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "bigbyte.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "bishrom.com",
     "tier": "dead",
     "platform": null,
@@ -2782,6 +2739,16 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "gndgadgets.com",
@@ -2814,16 +2781,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "itti.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "juju-wears.com",
     "tier": "dead",
     "platform": null,
@@ -2844,6 +2801,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "kathmanduclothing.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 429: Too Many Requests"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "kinaun.com",
     "tier": "dead",
     "platform": null,
@@ -2852,6 +2819,16 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "maayus.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "mudita.com.np",
@@ -2892,6 +2869,16 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "onlineit.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: URLError",
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+    ],
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "plussizenepal.com",
