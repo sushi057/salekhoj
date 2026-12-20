@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 17,
+    "sample_variants": 15,
     "variants_with_compare_at": 0,
-    "sample_title": "Uniqlo Fleece Button-Up Pullover",
+    "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 17,
+    "sample_variants": 15,
     "variants_with_compare_at": 0,
-    "sample_title": "Uniqlo Fleece Button-Up Pullover",
+    "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
     "vertical_hint": "Fashion"
   },
   {
@@ -129,8 +129,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Intima Red Perfume By Pendora Scents EDP &#8211; 100ml",
+    "variants_with_compare_at": 3,
+    "sample_title": "CeraVe Moisturizing Cream With Pump 453g",
     "vertical_hint": "Beauty"
   },
   {
@@ -139,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 24,
+    "sample_variants": 23,
     "variants_with_compare_at": 0,
-    "sample_title": "FEARLESS CAMO ZIP-UP",
+    "sample_title": "RANCOR FUR",
     "vertical_hint": "Fashion"
   },
   {
@@ -443,8 +443,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "Asus TUF Gaming A14 (AMD Ryzen 7 260 Processor | 16GB RAM | 512GB SSD | NVIDIA Geforce RTX 5050 8GB Graphics | 1-Zone RGB Keyboard | 14&#8243; WQXGA 2.5K 165Hz IPS Display )",
+    "variants_with_compare_at": 0,
+    "sample_title": "Asus TUF Gaming A16 (AMD Ryzen 9 270 Processor | 32GB DDR5 RAM | 1TB SSD | NVIDIA GeForce RTX™ 5070 8GB Graphics | 16-inch WUXGA 165Hz IPS Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -684,6 +684,23 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "maxnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "meesaa.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -738,6 +755,21 @@
     "variants_with_compare_at": 0,
     "sample_title": "Eraderm Moisturising Lotion",
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "navigate.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "nenepal.com",
@@ -1132,7 +1164,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Karishma Zing Quartz Analog Blue Dial Stainless Steel Strap Watch for Men",
+    "sample_title": "Titan Silver Dial Gold Stainless Steel Strap Analog Watch for Couple",
     "vertical_hint": "Fashion"
   },
   {
@@ -1171,9 +1203,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 236,
-    "variants_with_compare_at": 236,
-    "sample_title": "Men's Hooded Short Down Jacket for Winter",
+    "sample_variants": 80,
+    "variants_with_compare_at": 80,
+    "sample_title": "Men's Casual Bomber Jacket Thickened Loose Baseball Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -1288,20 +1320,6 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "choicemandu.com",
-    "tier": "2",
-    "platform": "opencart",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://choicemandu.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "cplanetnp.com",
@@ -1726,6 +1744,20 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "nepkids.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://nepkids.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "neshop.com.np",
     "tier": "2",
     "platform": null,
@@ -1755,6 +1787,23 @@
     ],
     "final_url": "https://nvnightvision.com/np",
     "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "qualitycomputer.com.np",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://qualitycomputer.com.np",
+    "ldjson_types": [
+      "ElectronicsStore",
+      "WebSite"
+    ],
     "price_in_html": true,
     "vertical_hint": "Electronics"
   },
@@ -2153,7 +2202,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://dealayo.com",
     "ldjson_types": [],
@@ -2642,20 +2691,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "yara.com.np",
-    "tier": "3",
-    "platform": "next.js",
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://yara.com.np",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "allureinternational.com.np",
     "tier": "dead",
     "platform": null,
@@ -2694,6 +2729,16 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "gndgadgets.com",
@@ -2766,16 +2811,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "maxnepal.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "mudita.com.np",
     "tier": "dead",
     "platform": null,
@@ -2796,32 +2831,12 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "navigate.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "nepalfitness.com",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: URLError",
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "nepkids.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2854,16 +2869,6 @@
       "home: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "qualitycomputer.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "sastoprint.com",
@@ -2922,6 +2927,16 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 522: <none>"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "yara.com.np",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "home: HTTPError: HTTP Error 502: Bad Gateway"
     ],
     "vertical_hint": "Fashion"
   }
