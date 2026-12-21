@@ -5,7 +5,7 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 15,
+    "sample_variants": 14,
     "variants_with_compare_at": 0,
     "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
     "vertical_hint": "Fashion"
@@ -16,7 +16,7 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 15,
+    "sample_variants": 14,
     "variants_with_compare_at": 0,
     "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
     "vertical_hint": "Fashion"
@@ -70,7 +70,7 @@
     "sample_products": 5,
     "sample_variants": 16,
     "variants_with_compare_at": 0,
-    "sample_title": "Japanese Cherry Blossom Fuji Tenugui Towel",
+    "sample_title": "Jerryfish KANZASHI Hairpin",
     "vertical_hint": "Fashion"
   },
   {
@@ -196,7 +196,7 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
+    "variants_with_compare_at": 1,
     "sample_title": "Plum 5% Glycolic Acid &#38; Goji Berry Exfoliating Toner",
     "vertical_hint": "Beauty"
   },
@@ -270,7 +270,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Comfortable Fleece Lined Panties",
+    "sample_title": "Embroidery Floral Lace Black Lingerie Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -422,7 +422,7 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: TimeoutError"
     ],
     "final_url": "https://humttonepal.com",
     "ldjson_types": [],
@@ -444,7 +444,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Asus TUF Gaming A16 (AMD Ryzen 9 270 Processor | 32GB DDR5 RAM | 1TB SSD | NVIDIA GeForce RTX™ 5070 8GB Graphics | 16-inch WUXGA 165Hz IPS Display)",
+    "sample_title": "HP EliteBook 645 G8 (AMD Ryzen 5 7535U Processor | 8GB RAM | 512GB SSD | AMD Radeon Graphics | Backlit Keyboard | 14&#8243; FHD Display)",
     "vertical_hint": "Electronics"
   },
   {
@@ -459,7 +459,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "BioTechUSA Mega Omega-3 180 Softgels",
+    "sample_title": "BigMan Multi Vits Daily Essential Multivitamin – 60 Servings",
     "vertical_hint": "Fitness"
   },
   {
@@ -757,21 +757,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "navigate.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://navigate.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "nenepal.com",
     "tier": "1",
     "platform": "shopify",
@@ -1052,9 +1037,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 47,
+    "sample_variants": 49,
     "variants_with_compare_at": 0,
-    "sample_title": "Anne Klein Ankle Boots",
+    "sample_title": "Giani Bernini Ankle Boots",
     "vertical_hint": "Fashion"
   },
   {
@@ -1193,8 +1178,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Redragon H260 HYLAS RGB Black Gaming Headphone",
+    "variants_with_compare_at": 4,
+    "sample_title": "Lenovo IdeaPad Slim 3 15IWC11 &#8211; Intel Core 7 350 &#8211; 16GB RAM &#8211; 512GB NVMe SSD &#8211; Intel Integrated Graphics &#8211; 15.3&#8243; WUXGA IPS Touch &#8211; Windows 11 &#8211; Cosmic Blue",
     "vertical_hint": "Electronics"
   },
   {
@@ -1203,9 +1188,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 80,
-    "variants_with_compare_at": 80,
-    "sample_title": "Men's Casual Bomber Jacket Thickened Loose Baseball Jacket",
+    "sample_variants": 113,
+    "variants_with_compare_at": 113,
+    "sample_title": "Faux Fur Thick Warm Trapper Hat with Ear Flaps",
     "vertical_hint": "Fashion"
   },
   {
@@ -1364,20 +1349,6 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "durbarmart.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://durbarmart.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "ekjor.com",
@@ -1678,6 +1649,22 @@
     ],
     "price_in_html": true,
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "ktmcty.com",
+    "tier": "2",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://ktmcty.com",
+    "ldjson_types": [
+      "LocalBusiness"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "lookscart.com",
@@ -2202,7 +2189,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: TimeoutError"
     ],
     "final_url": "https://dealayo.com",
     "ldjson_types": [],
@@ -2461,20 +2448,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "ktmcty.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://ktmcty.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "lacosmeticsnepal.com",
     "tier": "3",
     "platform": null,
@@ -2542,6 +2515,20 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://mystorenepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "navigate.com.np",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2691,6 +2678,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "yara.com.np",
+    "tier": "3",
+    "platform": "next.js",
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://yara.com.np",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "allureinternational.com.np",
     "tier": "dead",
     "platform": null,
@@ -2737,6 +2738,16 @@
     "notes": [
       "products.json: HTTPError",
       "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "durbarmart.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 522: <none>"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2856,7 +2867,7 @@
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     ],
     "vertical_hint": "Electronics"
   },
@@ -2896,7 +2907,7 @@
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 111] Connection refused>"
+      "home: URLError: <urlopen error [Errno -2] Name or service not known>"
     ],
     "vertical_hint": "Beauty"
   },
@@ -2927,16 +2938,6 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "yara.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "home: HTTPError: HTTP Error 502: Bad Gateway"
     ],
     "vertical_hint": "Fashion"
   }
