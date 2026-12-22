@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 14,
+    "sample_variants": 11,
     "variants_with_compare_at": 0,
-    "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
+    "sample_title": "CASIO ANALOG WATCH MWA-100H-1AV",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 14,
+    "sample_variants": 11,
     "variants_with_compare_at": 0,
-    "sample_title": "Bleu de Chanel Eau de Parfum 100ml Holiday Edition",
+    "sample_title": "CASIO ANALOG WATCH MWA-100H-1AV",
     "vertical_hint": "Fashion"
   },
   {
@@ -68,9 +68,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
+    "sample_variants": 7,
     "variants_with_compare_at": 0,
-    "sample_title": "Jerryfish KANZASHI Hairpin",
+    "sample_title": "Modern Japanese Dishcloth - Spring Flower",
     "vertical_hint": "Fashion"
   },
   {
@@ -294,9 +294,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 13,
-    "variants_with_compare_at": 13,
-    "sample_title": "Antique Bell Wind Chime",
+    "sample_variants": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Pyrite  Bracelet",
     "vertical_hint": "Fashion"
   },
   {
@@ -422,7 +422,7 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: TimeoutError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://humttonepal.com",
     "ldjson_types": [],
@@ -443,8 +443,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "HP EliteBook 645 G8 (AMD Ryzen 5 7535U Processor | 8GB RAM | 512GB SSD | AMD Radeon Graphics | Backlit Keyboard | 14&#8243; FHD Display)",
+    "variants_with_compare_at": 1,
+    "sample_title": "Blackview Link 2 Tablet (4GB RAM | 128GB ROM | Quad-core Unisoc Tiger T310 | 8.68″ HD+ IPS Display | Wi-Fi | 5000mAh Battery | MicroSD up to 2TB)",
     "vertical_hint": "Electronics"
   },
   {
@@ -711,8 +711,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "RI-434 &#8211; Dainty Adjustable Dual Blossom Finger Ring for Women",
+    "variants_with_compare_at": 2,
+    "sample_title": "PS-433 &#8211; Timeless Classic Swirl American Diamond Pearl Pendant Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -757,6 +757,21 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "navigate.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "nenepal.com",
     "tier": "1",
     "platform": "shopify",
@@ -773,9 +788,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 7,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Masterarts Handpainted Achi Chokyi Drolma Statue 11.5\"H",
+    "sample_title": "Fully Gold Plated Antique Style Yama Dharmaraja Statue 23\"H",
     "vertical_hint": "Fashion"
   },
   {
@@ -908,6 +923,21 @@
     "variants_with_compare_at": 0,
     "sample_title": "tailored straight fit Dark Navy Wash denim Jeans Pant",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "obsessioncosmetics.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://obsessioncosmetics.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#38; Setting Powder -BANANA BREAD 6g",
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "primeemarket.com",
@@ -1178,9 +1208,24 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Lenovo IdeaPad Slim 3 15IWC11 &#8211; Intel Core 7 350 &#8211; 16GB RAM &#8211; 512GB NVMe SSD &#8211; Intel Integrated Graphics &#8211; 15.3&#8243; WUXGA IPS Touch &#8211; Windows 11 &#8211; Cosmic Blue",
+    "variants_with_compare_at": 5,
+    "sample_title": "Acer Aspire One A114-43 &#8211; AMD Ryzen 3 7320U &#8211; 8GB LPDDR5 &#8211; 512GB SSD &#8211; AMD Radeon 610M &#8211; 14.1&#8243; HD TN &#8211; Windows 11 Home &#8211; Silver",
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "tshirtnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://tshirtnepal.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Dirtywash Sweatshirt",
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "tudoholic.com",
@@ -1188,9 +1233,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 113,
-    "variants_with_compare_at": 113,
-    "sample_title": "Faux Fur Thick Warm Trapper Hat with Ear Flaps",
+    "sample_variants": 80,
+    "variants_with_compare_at": 80,
+    "sample_title": "STOCK-Abstract Printed Chiffon Saree without Blouse, Turquoise Blue",
     "vertical_hint": "Fashion"
   },
   {
@@ -1307,6 +1352,20 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "choicemandu.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://choicemandu.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "cplanetnp.com",
     "tier": "2",
     "platform": null,
@@ -1349,6 +1408,20 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "durbarmart.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://durbarmart.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "ekjor.com",
@@ -2189,7 +2262,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://dealayo.com",
     "ldjson_types": [],
@@ -2520,20 +2593,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "navigate.com.np",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://navigate.com.np",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "nepalcan.com",
     "tier": "3",
     "platform": null,
@@ -2732,26 +2791,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "choicemandu.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "durbarmart.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
@@ -2852,16 +2891,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "obsessioncosmetics.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Beauty"
-  },
-  {
     "domain": "onlineit.com.np",
     "tier": "dead",
     "platform": null,
@@ -2928,16 +2957,6 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "tshirtnepal.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 522: <none>"
     ],
     "vertical_hint": "Fashion"
   }
