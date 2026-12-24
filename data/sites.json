@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
+    "sample_variants": 7,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Therma Sphere Jacket",
+    "sample_title": "Nike Club Alumni French Terry Shorts",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
+    "sample_variants": 7,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Therma Sphere Jacket",
+    "sample_title": "Nike Club Alumni French Terry Shorts",
     "vertical_hint": "Fashion"
   },
   {
@@ -46,6 +46,21 @@
     "variants_with_compare_at": 5,
     "sample_title": "KHADLAJ CAFFE LATTE  100ML |UNISEX",
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "amaghar.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://www.amaghar.com/",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "Traditional Newari Wooden Photo Frame – Portrait (30 × 41 cm)",
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "ametsuchicollection.com",
@@ -89,6 +104,21 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "bigbyte.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://bigbyte.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Apple MacBook Pro 16-inch M5 Pro 24GB RAM 1TB SSD",
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "bonjournp.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -99,8 +129,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "CeraVe Moisturizing Cream With Pump 453g",
+    "variants_with_compare_at": 2,
+    "sample_title": "Bare Anatomy Advanced Hair Growth Serum &#8211; 30ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -120,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
-    "variants_with_compare_at": 16,
-    "sample_title": "UGREEN HiTune Max5s Wireless Noise Cancelling Headphones",
+    "sample_variants": 7,
+    "variants_with_compare_at": 7,
+    "sample_title": "JBL Tune 305C USB-C Wired Earbuds with Hi-Res Audio",
     "vertical_hint": "Fashion"
   },
   {
@@ -137,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "CARBON 579P &#8211; Black Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
+    "sample_title": "CARBON 579P &#8211; Coffee Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -229,6 +259,21 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "elevelingerie.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://elevelingerie.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Embroidery Floral Lace Black Lingerie Set",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "fashionlagoon.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -287,7 +332,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Asta Black Clover Vintage Hoodie",
+    "sample_title": "Men&#8217;s Winter Puffer Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -398,9 +443,39 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Blackview Link 8 Tablet (12GB RAM | 256GB ROM | Octa-core MediaTek Helio G100 | 12.7″ 2K+ IPS 90Hz Display | Wi-Fi | 8400mAh Battery | 18W Fast Charging)",
+    "variants_with_compare_at": 4,
+    "sample_title": "HP 15 Laptop (AMD Ryzen 7 7730U Processor | 16GB RAM | 512GB SSD | AMD Radeon Graphics | Backlit Keyboard | 15.6&#8243; FHD Display)",
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "jirihealth.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://jirihealth.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "GNC Pro Performance Creatine + Electrolytes 250g – Orange",
+    "vertical_hint": "Fitness"
+  },
+  {
+    "domain": "jirinu.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://jirinu.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Jiri Nutrition Men&#8217;s Workout T-Shirt",
+    "vertical_hint": "Fitness"
   },
   {
     "domain": "jutapasal.com",
@@ -478,9 +553,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 53,
-    "variants_with_compare_at": 29,
-    "sample_title": "Kids Pillow 1Y Plus",
+    "sample_variants": 38,
+    "variants_with_compare_at": 11,
+    "sample_title": "Kokroma - Fleece Hand Towel",
     "vertical_hint": "Fashion"
   },
   {
@@ -515,6 +590,36 @@
     "variants_with_compare_at": 0,
     "sample_title": "COSRX Full Fit Propolis Synergy Toner",
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "lakhey.co",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://lakhey.co",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 2,
+    "sample_title": "Baby henley jumper",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "lds.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://lds.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Acer Aspire Lite AL15-53P-56PA-Intel® Core™ 5-120U Series 1/8GB RAM DDR4/512GB SSD/15.6&#8243; Full HD IPS Screen/Intel® Graphics (Silver)",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "logo-madeinnepal.com",
@@ -632,12 +737,12 @@
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://mheecha.com",
+    "final_url": "https://www.mheecha.com/",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Archer Backpack",
+    "sample_title": "Downtown Roll-Top",
     "vertical_hint": "Fashion"
   },
   {
@@ -731,6 +836,23 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Baba Adventure Tourist Bus",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "nephot.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://nephot.com",
+    "ldjson_types": [
+      "OnlineStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Electric Baby Nail Trimmer and Gentle Nail Care Tool for Newborns",
     "vertical_hint": "Fashion"
   },
   {
@@ -859,6 +981,24 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "sazunajewellers.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: JSONDecodeError"
+    ],
+    "final_url": "https://sazunajewellers.com",
+    "ldjson_types": [
+      "JewelryStore",
+      "LocalBusiness"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 5,
+    "sample_title": "Men Diamond Rings &#8211; DGR2332",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "scottssweaters.com",
     "tier": "1",
     "platform": "shopify",
@@ -959,6 +1099,21 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "sublime.boutique",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://sublime.boutique",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Sublime Handmade Dhaka Family Pasni Set",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "swodeshi.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -973,6 +1128,21 @@
     "sample_products": 5,
     "variants_with_compare_at": 0,
     "sample_title": "Traditional Black Daura Suruwal for Men | LOPHO",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "theprintfactorynepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://theprintfactorynepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "ParTea All Day Long Crop Top",
     "vertical_hint": "Fashion"
   },
   {
@@ -994,7 +1164,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Silver Dial Gold Stainless Steel Strap Analog Watch for Couple",
+    "sample_title": "Titan Quartz Analog Silver Dial Two Toned Stainless Steel Strap Watch For Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1048,9 +1218,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 74,
-    "variants_with_compare_at": 74,
-    "sample_title": "STOCK-Solid Women Quilted Puffer Jacket, Red",
+    "sample_variants": 44,
+    "variants_with_compare_at": 44,
+    "sample_title": "Unisex Napoleon Cross Slim Leather Jacket",
     "vertical_hint": "Fashion"
   },
   {
@@ -1065,7 +1235,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "UFO Zip Collared Sweatshirt",
+    "sample_title": "Contrast Tracksuit",
     "vertical_hint": "Fashion"
   },
   {
@@ -1165,6 +1335,20 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://choicemandu.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "cplanetnp.com",
@@ -1435,20 +1619,18 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "goldstarshoes.com",
+    "domain": "hardwarepasal.com",
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
       "wc-store-api: JSONDecodeError"
     ],
-    "final_url": "https://goldstarshoes.com",
-    "ldjson_types": [
-      "Organization"
-    ],
+    "final_url": "https://hardwarepasal.com",
+    "ldjson_types": [],
     "price_in_html": true,
-    "vertical_hint": "Fashion"
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "healme.com.np",
@@ -1544,6 +1726,22 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "makuratech.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.makuratech.com/",
+    "ldjson_types": [
+      "Organization "
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "nagmani.com.np",
     "tier": "2",
     "platform": "magento",
@@ -1584,7 +1782,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://nepkids.com",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "Organization",
+      "WebSite"
+    ],
     "price_in_html": true,
     "vertical_hint": "Fashion"
   },
@@ -1814,6 +2015,25 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "vitaminepal.com",
+    "tier": "2",
+    "platform": "wordpress",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://vitaminepal.com",
+    "ldjson_types": [
+      "FAQPage",
+      "Organization",
+      "Store",
+      "WebSite"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "affordablethriftstorenepal.com",
     "tier": "3",
     "platform": "next.js",
@@ -1837,20 +2057,6 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://agantraders.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "amaghar.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://www.amaghar.com/",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -1966,6 +2172,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "citystorenepal.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://citystorenepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "clothesnepal.com",
     "tier": "3",
     "platform": null,
@@ -2014,12 +2234,26 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://dealayo.com",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "dermaconceptnepal.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://dermaconceptnepal.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "dietnepal.com",
@@ -2113,20 +2347,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "gndgadgets.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://gndgadgets.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "gnextcom.com",
     "tier": "3",
     "platform": null,
@@ -2141,6 +2361,22 @@
     ],
     "price_in_html": false,
     "vertical_hint": "Electronics"
+  },
+  {
+    "domain": "goldstarshoes.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://goldstarshoes.com",
+    "ldjson_types": [
+      "Organization"
+    ],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "gorkhaathletic.com",
@@ -2251,6 +2487,24 @@
     ],
     "final_url": "https://jhoomkanepal.com",
     "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "kathmanduclothing.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://kathmanduclothing.com",
+    "ldjson_types": [
+      "Organization",
+      "WebPage",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2528,27 +2782,17 @@
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "bigbyte.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Electronics"
   },
   {
     "domain": "bishrom.com",
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2563,52 +2807,12 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "choicemandu.com",
+    "domain": "gndgadgets.com",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "citystorenepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "dermaconceptnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "elevelingerie.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "hardwarepasal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error timed out>"
+      "home: HTTPError: HTTP Error 404: Not Found"
     ],
     "vertical_hint": "Electronics"
   },
@@ -2643,26 +2847,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "jirihealth.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fitness"
-  },
-  {
-    "domain": "jirinu.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fitness"
-  },
-  {
     "domain": "juju-wears.com",
     "tier": "dead",
     "platform": null,
@@ -2673,52 +2857,12 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kathmanduclothing.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "kinaun.com",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "lakhey.co",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "lds.com.np",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "makuratech.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Electronics"
   },
@@ -2753,16 +2897,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "nephot.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "onlineit.com.np",
     "tier": "dead",
     "platform": null,
@@ -2787,18 +2921,8 @@
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error timed out>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "sazunajewellers.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
       "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2823,32 +2947,12 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "sublime.boutique",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "thaili.com.np",
     "tier": "dead",
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error timed out>"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "theprintfactorynepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2861,15 +2965,5 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "vitaminepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
-    ],
-    "vertical_hint": "Fitness"
   }
 ]
