@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 7,
+    "sample_variants": 11,
     "variants_with_compare_at": 0,
-    "sample_title": "ADIDAS X FEWOCIOUS BUCKET HAT",
+    "sample_title": "Nike Sportswear Club French Terry Joggers",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 7,
+    "sample_variants": 11,
     "variants_with_compare_at": 0,
-    "sample_title": "ADIDAS X FEWOCIOUS BUCKET HAT",
+    "sample_title": "Nike Sportswear Club French Terry Joggers",
     "vertical_hint": "Fashion"
   },
   {
@@ -134,14 +134,25 @@
     "vertical_hint": "Beauty"
   },
   {
+    "domain": "brocadeofficial.com",
+    "tier": "1",
+    "platform": "shopify",
+    "notes": [],
+    "sample_products": 5,
+    "sample_variants": 22,
+    "variants_with_compare_at": 0,
+    "sample_title": "SHEARLING FUR",
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "brother-mart.com",
     "tier": "1",
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 11,
-    "variants_with_compare_at": 11,
-    "sample_title": "Belkin 7-Port USB-C Hub with Dual USB-C Ports",
+    "sample_variants": 7,
+    "variants_with_compare_at": 7,
+    "sample_title": "UGREEN Studio Max 5s + Anker Zolo 30W Combo Offer",
     "vertical_hint": "Fashion"
   },
   {
@@ -475,21 +486,6 @@
     "sample_variants": 40,
     "variants_with_compare_at": 0,
     "sample_title": "GoldStar KODA Casual Sneakers For Men GS195",
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "kallistodesignsnepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://kallistodesignsnepal.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Scalloped Stole",
     "vertical_hint": "Fashion"
   },
   {
@@ -882,21 +878,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "nktmen.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://nktmen.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "tailored straight fit Dark Navy Wash denim Jeans Pant",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "obsessioncosmetics.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -1002,9 +983,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 38,
-    "variants_with_compare_at": 38,
-    "sample_title": "Cream Floral Printed Linen Asymmetrical Kurta Set",
+    "sample_variants": 23,
+    "variants_with_compare_at": 23,
+    "sample_title": "Teal Green Silk Blend Floral Printed Straight Kurta Set with Dupatta",
     "vertical_hint": "Fashion"
   },
   {
@@ -1180,8 +1161,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Lenovo Legion 5i 15IAX11 &#8211; Intel Core 7 245HX &#8211; 16GB RAM &#8211; 512GB SSD &#8211; RTX 5060 8GB &#8211; 15.3&#8243; 3K 165Hz OLED &#8211; Windows 11 &#8211; Glacier White",
+    "variants_with_compare_at": 4,
+    "sample_title": "ASUS Zenbook 14 UM3405GA &#8211; 14&#8243; WUXGA 60Hz OLED Touch &#8211; Ryzen AI 9 465 &#8211; 16GB RAM &#8211; 512GB SSD &#8211; Radeon 880M &#8211; Windows 11 &#8211; Copilot+ PC &#8211; Jasper Gray",
     "vertical_hint": "Electronics"
   },
   {
@@ -1205,9 +1186,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 29,
-    "variants_with_compare_at": 29,
-    "sample_title": "Gold Plated Stone Studded Maang Tikka, Red",
+    "sample_variants": 18,
+    "variants_with_compare_at": 18,
+    "sample_title": "Men Mesh Walking Non-Marking Shoes, Navy Blue",
     "vertical_hint": "Fashion"
   },
   {
@@ -1247,8 +1228,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "Lenovo IdeaPad Slim 3i 15IWC11 | Intel Core 5 320, 8GB DDR5, 256GB SSD, 15.3&#8243; WUXGA (Luna Grey)",
+    "variants_with_compare_at": 3,
+    "sample_title": "Acer Aspire One 14 A114-43 | AMD Ryzen 3 7320U Processor, 8GB LPDDR5 RAM, 512GB SSD, 14&#8243; HD (1366&#215;768) Display, AMD Radeon 610M Graphics, MS Office Home 2024, Windows 11 Home, 1 Year Warranty (Pure Silver)",
     "vertical_hint": "Electronics"
   },
   {
@@ -1702,7 +1683,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://www.makuratech.com/",
     "ldjson_types": [
@@ -1952,23 +1933,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "thriftstorenepal.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://www.thriftstorenepal.com/",
-    "ldjson_types": [
-      "Organization",
-      "WebSite"
-    ],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "tsarmoire.com",
     "tier": "2",
     "platform": null,
@@ -2129,20 +2093,6 @@
     ],
     "price_in_html": false,
     "vertical_hint": "Fitness"
-  },
-  {
-    "domain": "brocadeofficial.com",
-    "tier": "3",
-    "platform": "shopify",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://brocadeofficial.com/password",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "caravan.com.np",
@@ -2431,7 +2381,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.hubanepal.com/",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "LocalBusiness",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2566,20 +2519,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "mydermaearth.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://www.mydermaearth.com/",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "mystorenepal.com",
@@ -2844,6 +2783,16 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "kallistodesignsnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: TimeoutError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "kinaun.com",
     "tier": "dead",
     "platform": null,
@@ -2874,6 +2823,16 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "mydermaearth.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
+    ],
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "naviforce-watch.com",
     "tier": "dead",
     "platform": null,
@@ -2890,6 +2849,16 @@
     "notes": [
       "products.json: URLError",
       "home: URLError: <urlopen error [Errno -2] Name or service not known>"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "nktmen.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: URLError",
+      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
     ],
     "vertical_hint": "Fashion"
   },
@@ -2960,6 +2929,16 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 403: Forbidden"
+    ],
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "thriftstorenepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: TimeoutError",
+      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   }
