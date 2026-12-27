@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 11,
+    "sample_variants": 12,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Sportswear Club French Terry Joggers",
+    "sample_title": "Nike Air Zoom Pegasus 41",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 11,
+    "sample_variants": 12,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Sportswear Club French Terry Joggers",
+    "sample_title": "Nike Air Zoom Pegasus 41",
     "vertical_hint": "Fashion"
   },
   {
@@ -182,7 +182,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Mushroom Embroidered Hippie Cotton Harem Pants – Made in Nepal",
+    "sample_title": "Boho Hippie Patchwork Harem Pants – 100% Cotton Handmade Nepal Cargo Trousers",
     "vertical_hint": "Fashion"
   },
   {
@@ -444,7 +444,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "Logitech M90 Wired Optical Mouse – Dark Grey (910-001795)",
+    "sample_title": "Logitech M171 Wireless Optical Mouse Blue (2.4GHz Wireless | 1000 DPI | USB Nano Receiver)",
     "vertical_hint": "Electronics"
   },
   {
@@ -486,6 +486,21 @@
     "sample_variants": 40,
     "variants_with_compare_at": 0,
     "sample_title": "GoldStar KODA Casual Sneakers For Men GS195",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "kallistodesignsnepal.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://kallistodesignsnepal.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Scalloped Stole",
     "vertical_hint": "Fashion"
   },
   {
@@ -538,9 +553,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 34,
-    "variants_with_compare_at": 31,
-    "sample_title": "Muslin Handkerchief",
+    "sample_variants": 58,
+    "variants_with_compare_at": 23,
+    "sample_title": "Heritage Welcome Gift Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -725,21 +740,6 @@
     "vertical_hint": "Fitness"
   },
   {
-    "domain": "navigate.com.np",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://navigate.com.np",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "nenepal.com",
     "tier": "1",
     "platform": "shopify",
@@ -874,23 +874,8 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Newmew Square Matte Eyeglass",
+    "sample_title": "Limitless Acetate Grey Eyeglass",
     "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "obsessioncosmetics.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://obsessioncosmetics.com",
-    "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "HUDA BEAUTY  Mini Easy Bake Loose Baking &#38; Setting Powder -BANANA BREAD 6g",
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "primeemarket.com",
@@ -1161,8 +1146,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "ASUS Zenbook 14 UM3405GA &#8211; 14&#8243; WUXGA 60Hz OLED Touch &#8211; Ryzen AI 9 465 &#8211; 16GB RAM &#8211; 512GB SSD &#8211; Radeon 880M &#8211; Windows 11 &#8211; Copilot+ PC &#8211; Jasper Gray",
+    "variants_with_compare_at": 5,
+    "sample_title": "Acer Aspire 7 A715-59G-56K6 &#8211; Intel Core 5 210H &#8211; 16GB RAM &#8211; 512GB SSD &#8211; RTX 3050 4GB &#8211; 15.6&#8243; FHD 144Hz IPS &#8211; Windows 11 &#8211; Titanium Black",
     "vertical_hint": "Electronics"
   },
   {
@@ -1186,9 +1171,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 18,
-    "variants_with_compare_at": 18,
-    "sample_title": "Men Mesh Walking Non-Marking Shoes, Navy Blue",
+    "sample_variants": 114,
+    "variants_with_compare_at": 114,
+    "sample_title": "Women Plaid Button Collarless Cape Coat",
     "vertical_hint": "Fashion"
   },
   {
@@ -1241,22 +1226,6 @@
     "sample_variants": 11,
     "variants_with_compare_at": 7,
     "sample_title": "The 'Explore' Travel Journal Set",
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "aoneleathercraft.com",
-    "tier": "2",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://aoneleathercraft.com",
-    "ldjson_types": [
-      "LocalBusiness"
-    ],
-    "price_in_html": true,
     "vertical_hint": "Fashion"
   },
   {
@@ -1683,7 +1652,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.makuratech.com/",
     "ldjson_types": [
@@ -1933,6 +1902,23 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "thriftstorenepal.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.thriftstorenepal.com/",
+    "ldjson_types": [
+      "Organization",
+      "WebSite"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "tsarmoire.com",
     "tier": "2",
     "platform": null,
@@ -2013,6 +1999,20 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "aoneleathercraft.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://aoneleathercraft.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "aroannepal.com",
     "tier": "3",
     "platform": null,
@@ -2073,7 +2073,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.bigapplenepal.com/",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "LocalBusiness",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2381,10 +2384,7 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.hubanepal.com/",
-    "ldjson_types": [
-      "LocalBusiness",
-      "WebSite"
-    ],
+    "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2535,6 +2535,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "navigate.com.np",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "nepalcan.com",
     "tier": "3",
     "platform": null,
@@ -2547,6 +2561,20 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fitness"
+  },
+  {
+    "domain": "obsessioncosmetics.com",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: JSONDecodeError",
+      "wc-store-api: JSONDecodeError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://obsessioncosmetics.com",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "onin.com.np",
@@ -2783,16 +2811,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "kallistodesignsnepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "kinaun.com",
     "tier": "dead",
     "platform": null,
@@ -2929,16 +2947,6 @@
     "notes": [
       "products.json: HTTPError",
       "home: HTTPError: HTTP Error 403: Forbidden"
-    ],
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "thriftstorenepal.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: TimeoutError",
-      "home: TimeoutError: The read operation timed out"
     ],
     "vertical_hint": "Fashion"
   }
