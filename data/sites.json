@@ -37,7 +37,7 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: URLError"
     ],
     "final_url": "https://www.allattar.com/",
     "ldjson_types": [],
@@ -139,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 22,
+    "sample_variants": 23,
     "variants_with_compare_at": 0,
-    "sample_title": "SHEARLING FUR",
+    "sample_title": "Angel Bleed Women’s Raglan Color Block Baby T-Shirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -167,7 +167,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "CARBON 579P &#8211; Coffee Casual Sneakers For Men &#8211; Caliber Shoes Nepal",
+    "sample_title": "ARCHER F484SK &#8211; Black Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -444,7 +444,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 1,
-    "sample_title": "Logitech M171 Wireless Optical Mouse Blue (2.4GHz Wireless | 1000 DPI | USB Nano Receiver)",
+    "sample_title": "Asus Vivobook 14A1404VA-EB281W(Intel Core 3 100U Series 1 Processor | 8GB RAM | 256GB SSD | Intel Graphics | Fingerprint Sensor | 14&#8243; FHD Display | 2 Year Int&#8217;l Warranty | 1 Year Perfect Warranty)",
     "vertical_hint": "Electronics"
   },
   {
@@ -553,9 +553,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 58,
-    "variants_with_compare_at": 23,
-    "sample_title": "Heritage Welcome Gift Set",
+    "sample_variants": 156,
+    "variants_with_compare_at": 21,
+    "sample_title": "Toddler Winter Warmer Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -874,7 +874,22 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Limitless Acetate Grey Eyeglass",
+    "sample_title": "Newmew Casa Shiny Sunglass",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "nktmen.com",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://nktmen.com",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "tailored straight fit Dark Navy Wash denim Jeans Pant",
     "vertical_hint": "Fashion"
   },
   {
@@ -948,7 +963,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Men Diamond Rings &#8211; DGR2332",
+    "sample_title": "Diamond Clover Bangle",
     "vertical_hint": "Fashion"
   },
   {
@@ -1171,9 +1186,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 114,
-    "variants_with_compare_at": 114,
-    "sample_title": "Women Plaid Button Collarless Cape Coat",
+    "sample_variants": 26,
+    "variants_with_compare_at": 26,
+    "sample_title": "Colourblocked Flap Pocket Detailed Padded Jacket, White",
     "vertical_hint": "Fashion"
   },
   {
@@ -1213,8 +1228,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Acer Aspire One 14 A114-43 | AMD Ryzen 3 7320U Processor, 8GB LPDDR5 RAM, 512GB SSD, 14&#8243; HD (1366&#215;768) Display, AMD Radeon 610M Graphics, MS Office Home 2024, Windows 11 Home, 1 Year Warranty (Pure Silver)",
+    "variants_with_compare_at": 0,
+    "sample_title": "Apple MacBook Pro 16 M5 Max | M5 Max Chip, 18-Core CPU, 40-Core GPU, 48GB Unified Memory, 2TB SSD, 16.2&#8243; Liquid Retina XDR Display, Touch ID, macOS, 1 Year Warranty (Silver)",
     "vertical_hint": "Electronics"
   },
   {
@@ -1226,6 +1241,22 @@
     "sample_variants": 11,
     "variants_with_compare_at": 7,
     "sample_title": "The 'Explore' Travel Journal Set",
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "aoneleathercraft.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: URLError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://aoneleathercraft.com",
+    "ldjson_types": [
+      "LocalBusiness"
+    ],
+    "price_in_html": true,
     "vertical_hint": "Fashion"
   },
   {
@@ -1999,20 +2030,6 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "aoneleathercraft.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://aoneleathercraft.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "aroannepal.com",
     "tier": "3",
     "platform": null,
@@ -2384,7 +2401,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.hubanepal.com/",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "LocalBusiness",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2477,20 +2497,6 @@
     "vertical_hint": "Beauty"
   },
   {
-    "domain": "megashopnepal.com",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://megashopnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fitness"
-  },
-  {
     "domain": "mishisa.com",
     "tier": "3",
     "platform": "next.js",
@@ -2521,6 +2527,20 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "mydermaearth.com",
+    "tier": "3",
+    "platform": "woocommerce",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://www.mydermaearth.com/",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Beauty"
+  },
+  {
     "domain": "mystorenepal.com",
     "tier": "3",
     "platform": null,
@@ -2539,7 +2559,7 @@
     "tier": "3",
     "platform": "woocommerce",
     "notes": [
-      "products.json: HTTPError",
+      "products.json: TimeoutError",
       "wc-store-api: HTTPError",
       "wc-store-api: HTTPError"
     ],
@@ -2561,20 +2581,6 @@
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fitness"
-  },
-  {
-    "domain": "obsessioncosmetics.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://obsessioncosmetics.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "onin.com.np",
@@ -2831,6 +2837,16 @@
     "vertical_hint": "Electronics"
   },
   {
+    "domain": "megashopnepal.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: URLError",
+      "home: URLError: <urlopen error [Errno -5] No address associated with hostname>"
+    ],
+    "vertical_hint": "Fitness"
+  },
+  {
     "domain": "mudita.com.np",
     "tier": "dead",
     "platform": null,
@@ -2839,16 +2855,6 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Electronics"
-  },
-  {
-    "domain": "mydermaearth.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 500: Internal Server Error"
-    ],
-    "vertical_hint": "Beauty"
   },
   {
     "domain": "naviforce-watch.com",
@@ -2871,14 +2877,14 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "nktmen.com",
+    "domain": "obsessioncosmetics.com",
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
     ],
-    "vertical_hint": "Fashion"
+    "vertical_hint": "Beauty"
   },
   {
     "domain": "onlineit.com.np",
