@@ -37,14 +37,14 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: URLError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://www.allattar.com/",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "KHADLAJ CAFFE LATTE  100ML |UNISEX",
+    "sample_title": "MAISON ALHAMBRA AVANT 100ML |FOR HIM",
     "vertical_hint": "Beauty"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 7,
-    "variants_with_compare_at": 7,
-    "sample_title": "UGREEN Studio Max 5s + Anker Zolo 30W Combo Offer",
+    "sample_variants": 10,
+    "variants_with_compare_at": 10,
+    "sample_title": "JBL USB-C Wired Headphones with Pure Bass Sound",
     "vertical_hint": "Fashion"
   },
   {
@@ -296,7 +296,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Pyrite Bracelet",
+    "sample_title": "Antique Finish Jambhala (Dzambhala) Statue",
     "vertical_hint": "Fashion"
   },
   {
@@ -443,8 +443,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 1,
-    "sample_title": "Asus Vivobook 14A1404VA-EB281W(Intel Core 3 100U Series 1 Processor | 8GB RAM | 256GB SSD | Intel Graphics | Fingerprint Sensor | 14&#8243; FHD Display | 2 Year Int&#8217;l Warranty | 1 Year Perfect Warranty)",
+    "variants_with_compare_at": 0,
+    "sample_title": "Logitech Scribe AI Whiteboard Camera (1080p AI-Powered Video | 148° Field of View | Wireless Share Button | White | 960-001383)",
     "vertical_hint": "Electronics"
   },
   {
@@ -667,23 +667,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "marknepal.com",
-    "tier": "1",
-    "platform": "woocommerce-store-api",
-    "notes": [
-      "products.json: HTTPError"
-    ],
-    "final_url": "https://www.marknepal.com/",
-    "ldjson_types": [
-      "BreadcrumbList"
-    ],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
-    "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Vacuum Storage Space Saver Bags in nepal",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "marsyangde.com",
     "tier": "1",
     "platform": "woocommerce-store-api",
@@ -697,6 +680,23 @@
     "variants_with_compare_at": 0,
     "sample_title": "Blazer with Expandable Flaps",
     "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "maxnepal.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://maxnepal.com.np",
+    "ldjson_types": [
+      "ElectronicsStore"
+    ],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 1,
+    "sample_title": "HP 15-fd0239wm Laptop | Intel Core i3-N305 | 8GB RAM | 256GB SSD | Intel Graphics | 15.6&#8243; FHD Touchscreen Laptop | 1 Year Warranty",
+    "vertical_hint": "Electronics"
   },
   {
     "domain": "meesaa.com",
@@ -738,6 +738,21 @@
     "variants_with_compare_at": 11,
     "sample_title": "MB Biozorb Performance Whey",
     "vertical_hint": "Fitness"
+  },
+  {
+    "domain": "navigate.com.np",
+    "tier": "1",
+    "platform": "woocommerce-store-api",
+    "notes": [
+      "products.json: HTTPError"
+    ],
+    "final_url": "https://navigate.com.np",
+    "ldjson_types": [],
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "sample_products": 5,
+    "variants_with_compare_at": 0,
+    "sample_title": "Navigate Two Layer Waterproof Jacket for Men",
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "nenepal.com",
@@ -874,7 +889,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Newmew Casa Shiny Sunglass",
+    "sample_title": "Limitless Tinted Brown Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -963,7 +978,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Diamond Clover Bangle",
+    "sample_title": "Diamond Nosepinn",
     "vertical_hint": "Fashion"
   },
   {
@@ -1132,7 +1147,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Purple Brown Dial Stainless Steel Analog Watch for Women",
+    "sample_title": "Titan Silver Special Dial Metal Strap Analog Watch for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1162,7 +1177,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Acer Aspire 7 A715-59G-56K6 &#8211; Intel Core 5 210H &#8211; 16GB RAM &#8211; 512GB SSD &#8211; RTX 3050 4GB &#8211; 15.6&#8243; FHD 144Hz IPS &#8211; Windows 11 &#8211; Titanium Black",
+    "sample_title": "Lenovo IdeaPad Slim 3 15IRH10R &#8211; Intel Core 5 210H &#8211; 16GB RAM &#8211; 512GB SSD &#8211; Intel Graphics &#8211; 15.3&#8243; WUXGA Display &#8211; Windows 11 &#8211; Luna Grey",
     "vertical_hint": "Electronics"
   },
   {
@@ -1186,9 +1201,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 26,
-    "variants_with_compare_at": 26,
-    "sample_title": "Colourblocked Flap Pocket Detailed Padded Jacket, White",
+    "sample_variants": 129,
+    "variants_with_compare_at": 129,
+    "sample_title": "Girls Summer Korean Style Two Piece Shorts Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -1228,8 +1243,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Apple MacBook Pro 16 M5 Max | M5 Max Chip, 18-Core CPU, 40-Core GPU, 48GB Unified Memory, 2TB SSD, 16.2&#8243; Liquid Retina XDR Display, Touch ID, macOS, 1 Year Warranty (Silver)",
+    "variants_with_compare_at": 4,
+    "sample_title": "HP 14-dq6199 | Intel N150 Processor, 4GB RAM, 128GB UFS Storage, 14&#8243; HD (1366&#215;768) Anti-Glare Display, Intel Graphics, Wi-Fi 6, Windows 11 Home, 1 Year Warranty (Jet Black)",
     "vertical_hint": "Electronics"
   },
   {
@@ -1248,7 +1263,7 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: URLError",
+      "products.json: HTTPError",
       "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
@@ -1286,20 +1301,6 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "choicemandu.com",
-    "tier": "2",
-    "platform": "opencart",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://choicemandu.com",
-    "ldjson_types": [],
-    "price_in_html": true,
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "cplanetnp.com",
@@ -1734,7 +1735,7 @@
     ],
     "final_url": "https://nepkids.com",
     "ldjson_types": [
-      "Organization",
+      "ClothingStore",
       "WebSite"
     ],
     "price_in_html": true,
@@ -2555,20 +2556,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "navigate.com.np",
-    "tier": "3",
-    "platform": "woocommerce",
-    "notes": [
-      "products.json: TimeoutError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://navigate.com.np",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "nepalcan.com",
     "tier": "3",
     "platform": null,
@@ -2761,10 +2748,20 @@
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 403: Forbidden"
+      "products.json: URLError",
+      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
     ],
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "dead",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "home: TimeoutError: The read operation timed out"
+    ],
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "gndgadgets.com",
@@ -2827,14 +2824,14 @@
     "vertical_hint": "Electronics"
   },
   {
-    "domain": "maxnepal.com.np",
+    "domain": "marknepal.com",
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: HTTPError",
-      "home: HTTPError: HTTP Error 404: Not Found"
+      "products.json: URLError",
+      "home: URLError: <urlopen error [Errno 111] Connection refused>"
     ],
-    "vertical_hint": "Electronics"
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "megashopnepal.com",
@@ -2842,7 +2839,7 @@
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Fitness"
   },
