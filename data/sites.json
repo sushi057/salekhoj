@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 12,
+    "sample_variants": 13,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Air Zoom Pegasus 41",
+    "sample_title": "New Balance Opp Core Large Waist Bag",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 12,
+    "sample_variants": 13,
     "variants_with_compare_at": 0,
-    "sample_title": "Nike Air Zoom Pegasus 41",
+    "sample_title": "New Balance Opp Core Large Waist Bag",
     "vertical_hint": "Fashion"
   },
   {
@@ -44,7 +44,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "MAISON ALHAMBRA AVANT 100ML |FOR HIM",
+    "sample_title": "10 ML ATOMIZER |VALENTINO DONNA BORN IN ROMA INTENSE EDP |FOR HER",
     "vertical_hint": "Beauty"
   },
   {
@@ -84,7 +84,7 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
+    "variants_with_compare_at": 1,
     "sample_title": "Soundcore H30i Wireless On-Ear Headphones",
     "vertical_hint": "Electronics"
   },
@@ -129,8 +129,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 2,
-    "sample_title": "Bare Anatomy Advanced Hair Growth Serum &#8211; 30ml",
+    "variants_with_compare_at": 3,
+    "sample_title": "Torriden Dive In Low Molecular Hyaluronic Acid Serum &#8211; 50ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -141,7 +141,7 @@
     "sample_products": 5,
     "sample_variants": 23,
     "variants_with_compare_at": 0,
-    "sample_title": "Angel Bleed Women’s Raglan Color Block Baby T-Shirt",
+    "sample_title": "AWSU Heavyweight Sunfade Oversized Hoodie",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +150,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 10,
-    "variants_with_compare_at": 10,
-    "sample_title": "JBL USB-C Wired Headphones with Pure Bass Sound",
+    "sample_variants": 9,
+    "variants_with_compare_at": 9,
+    "sample_title": "BenQ GW2790Q 27-Inch QHD IPS Monitor for Work",
     "vertical_hint": "Fashion"
   },
   {
@@ -444,7 +444,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Logitech Scribe AI Whiteboard Camera (1080p AI-Powered Video | 148° Field of View | Wireless Share Button | White | 960-001383)",
+    "sample_title": "Belkin 5M High-Speed HDMI Cable (4K Ultra HD | 3D Support | Nickel-Plated Connectors | F3Y020bt5M)",
     "vertical_hint": "Electronics"
   },
   {
@@ -458,8 +458,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "GNC Pro Performance Creatine + Electrolytes 250g – Orange",
+    "variants_with_compare_at": 2,
+    "sample_title": "Jiri Nutrition Synergy Protein 2.5kg, Chocolate Flavor",
     "vertical_hint": "Fitness"
   },
   {
@@ -474,7 +474,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Jiri Nutrition Men&#8217;s Workout T-Shirt",
+    "sample_title": "Jiri Nutrition Synergy Protein",
     "vertical_hint": "Fitness"
   },
   {
@@ -553,8 +553,8 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 156,
-    "variants_with_compare_at": 21,
+    "sample_variants": 127,
+    "variants_with_compare_at": 23,
     "sample_title": "Toddler Winter Warmer Set",
     "vertical_hint": "Fashion"
   },
@@ -618,7 +618,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Acer Aspire Lite AL15-53P-56PA-Intel® Core™ 5-120U Series 1/8GB RAM DDR4/512GB SSD/15.6&#8243; Full HD IPS Screen/Intel® Graphics (Silver)",
+    "sample_title": "Dell Vostro 3681 SFF i5 10th Gen/8GB RAM/256GB SSD/Without Monitor",
     "vertical_hint": "Electronics"
   },
   {
@@ -720,7 +720,7 @@
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://www.mheecha.com/",
+    "final_url": "https://mheecha.com",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
@@ -860,8 +860,8 @@
     "notes": [],
     "sample_products": 5,
     "sample_variants": 9,
-    "variants_with_compare_at": 0,
-    "sample_title": "Rose Garland",
+    "variants_with_compare_at": 1,
+    "sample_title": "Prayogshala by Sudheer Sharma",
     "vertical_hint": "Fashion"
   },
   {
@@ -938,14 +938,15 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError"
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError"
     ],
     "final_url": "https://rovekids.com.np/",
     "ldjson_types": [],
-    "store_api_path": "/wp-json/wc/store/products?per_page=5",
+    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Weighted Vest (4 &#38; 5 Kg)",
+    "sample_title": "Color Sorting Pom Pom Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -978,7 +979,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Diamond Nosepinn",
+    "sample_title": "Diamond Round Halo Stud Earrings",
     "vertical_hint": "Fashion"
   },
   {
@@ -1035,9 +1036,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 49,
+    "sample_variants": 43,
     "variants_with_compare_at": 0,
-    "sample_title": "Giani Bernini Ankle Boots",
+    "sample_title": "g Kensie Ankle Boots",
     "vertical_hint": "Fashion"
   },
   {
@@ -1147,7 +1148,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Titan Silver Special Dial Metal Strap Analog Watch for Women",
+    "sample_title": "Fastrack Stunners Silver Dial Metal Strap Watch for Guys",
     "vertical_hint": "Fashion"
   },
   {
@@ -1177,7 +1178,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Lenovo IdeaPad Slim 3 15IRH10R &#8211; Intel Core 5 210H &#8211; 16GB RAM &#8211; 512GB SSD &#8211; Intel Graphics &#8211; 15.3&#8243; WUXGA Display &#8211; Windows 11 &#8211; Luna Grey",
+    "sample_title": "Lenovo LOQ 15ARP10E Gaming Laptop &#8211; AMD Ryzen 7 170 &#8211; 16GB RAM &#8211; 512GB SSD &#8211; RTX 3050 6GB &#8211; 15.6&#8243; FHD 144Hz IPS &#8211; Windows 11 &#8211; Luna Grey",
     "vertical_hint": "Electronics"
   },
   {
@@ -1201,9 +1202,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 129,
-    "variants_with_compare_at": 129,
-    "sample_title": "Girls Summer Korean Style Two Piece Shorts Set",
+    "sample_variants": 180,
+    "variants_with_compare_at": 180,
+    "sample_title": "Men's Casual Tracksuit Two Piece Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -1243,8 +1244,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 4,
-    "sample_title": "HP 14-dq6199 | Intel N150 Processor, 4GB RAM, 128GB UFS Storage, 14&#8243; HD (1366&#215;768) Anti-Glare Display, Intel Graphics, Wi-Fi 6, Windows 11 Home, 1 Year Warranty (Jet Black)",
+    "variants_with_compare_at": 0,
+    "sample_title": "Samsung Galaxy A57 5G | 12GB RAM, 256GB Storage, 6.7&#8243; FHD+ Super AMOLED 120Hz, 50MP Camera, 5000mAh 45W",
     "vertical_hint": "Electronics"
   },
   {
@@ -1393,8 +1394,8 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://evanmens.com",
@@ -1407,8 +1408,8 @@
     "tier": "2",
     "platform": null,
     "notes": [
-      "products.json: JSONDecodeError",
-      "wc-store-api: JSONDecodeError",
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://evewomens.com",
@@ -2838,7 +2839,7 @@
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: URLError",
+      "products.json: HTTPError",
       "home: HTTPError: HTTP Error 500: Internal Server Error"
     ],
     "vertical_hint": "Fitness"
