@@ -5,9 +5,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 13,
+    "sample_variants": 12,
     "variants_with_compare_at": 0,
-    "sample_title": "New Balance Opp Core Large Waist Bag",
+    "sample_title": "Adidas Adilette Aqua Slides",
     "vertical_hint": "Fashion"
   },
   {
@@ -16,9 +16,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 13,
+    "sample_variants": 12,
     "variants_with_compare_at": 0,
-    "sample_title": "New Balance Opp Core Large Waist Bag",
+    "sample_title": "Adidas Adilette Aqua Slides",
     "vertical_hint": "Fashion"
   },
   {
@@ -138,10 +138,10 @@
     "tier": "1",
     "platform": "shopify",
     "notes": [],
-    "sample_products": 5,
-    "sample_variants": 23,
+    "sample_products": 4,
+    "sample_variants": 24,
     "variants_with_compare_at": 0,
-    "sample_title": "AWSU Heavyweight Sunfade Oversized Hoodie",
+    "sample_title": "SULFUR SLIDES",
     "vertical_hint": "Fashion"
   },
   {
@@ -444,7 +444,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Belkin 5M High-Speed HDMI Cable (4K Ultra HD | 3D Support | Nickel-Plated Connectors | F3Y020bt5M)",
+    "sample_title": "Belkin BoostCharge Pro Dual USB-C GaN Wall Charger 65W (PPS Fast Charging | Compact Design | White | WCH013zbWH)",
     "vertical_hint": "Electronics"
   },
   {
@@ -483,7 +483,7 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 40,
+    "sample_variants": 45,
     "variants_with_compare_at": 0,
     "sample_title": "GoldStar KODA Casual Sneakers For Men GS195",
     "vertical_hint": "Fashion"
@@ -524,9 +524,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 16,
-    "variants_with_compare_at": 11,
-    "sample_title": "One-of-a-Kind Flowy Recycled Sari Maxi Skirt",
+    "sample_variants": 10,
+    "variants_with_compare_at": 5,
+    "sample_title": "Multicolor lungi inspired Plaid Print Flowy Skirt",
     "vertical_hint": "Fashion"
   },
   {
@@ -553,9 +553,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 127,
-    "variants_with_compare_at": 23,
-    "sample_title": "Toddler Winter Warmer Set",
+    "sample_variants": 157,
+    "variants_with_compare_at": 21,
+    "sample_title": "Heritage Welcome Gift Set",
     "vertical_hint": "Fashion"
   },
   {
@@ -577,7 +577,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "COSRX Full Fit Propolis Synergy Toner",
+    "sample_title": "ANUA PDRN Collagen Glow Facial Serum Spray 30ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -588,7 +588,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "COSRX Full Fit Propolis Synergy Toner",
+    "sample_title": "ANUA PDRN Collagen Glow Facial Serum Spray 30ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -720,7 +720,7 @@
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://mheecha.com",
+    "final_url": "https://www.mheecha.com/",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
@@ -859,9 +859,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
-    "variants_with_compare_at": 1,
-    "sample_title": "Prayogshala by Sudheer Sharma",
+    "sample_variants": 19,
+    "variants_with_compare_at": 8,
+    "sample_title": "Off-White Tamang Askot Waistcoat for Men",
     "vertical_hint": "Fashion"
   },
   {
@@ -938,15 +938,14 @@
     "tier": "1",
     "platform": "woocommerce-store-api",
     "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError"
+      "products.json: HTTPError"
     ],
     "final_url": "https://rovekids.com.np/",
     "ldjson_types": [],
-    "store_api_path": "/?rest_route=/wc/store/products&per_page=5",
+    "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Color Sorting Pom Pom Set",
+    "sample_title": "Weighted Vest (4 &#38; 5 Kg)",
     "vertical_hint": "Fashion"
   },
   {
@@ -1036,9 +1035,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 43,
+    "sample_variants": 40,
     "variants_with_compare_at": 0,
-    "sample_title": "g Kensie Ankle Boots",
+    "sample_title": "Kelly & Katie Pumps",
     "vertical_hint": "Fashion"
   },
   {
@@ -1148,7 +1147,7 @@
     "sample_products": 5,
     "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Fastrack Stunners Silver Dial Metal Strap Watch for Guys",
+    "sample_title": "Sonata Quartz Analog Champagne Dial Stainless Steel Strap Watch for Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -1201,10 +1200,10 @@
     "tier": "1",
     "platform": "shopify",
     "notes": [],
-    "sample_products": 5,
-    "sample_variants": 180,
-    "variants_with_compare_at": 180,
-    "sample_title": "Men's Casual Tracksuit Two Piece Set",
+    "sample_products": 2,
+    "sample_variants": 15,
+    "variants_with_compare_at": 15,
+    "sample_title": "Ethnic Style Cushion Soft Bag, Waist Support Backrest Pillow",
     "vertical_hint": "Fashion"
   },
   {
@@ -1219,7 +1218,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Contrast Tracksuit",
+    "sample_title": "UFO Henley Fleece Pullover",
     "vertical_hint": "Fashion"
   },
   {
@@ -2491,7 +2490,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
+      "wc-store-api: TimeoutError"
     ],
     "final_url": "https://lacosmeticsnepal.com",
     "ldjson_types": [],
@@ -2749,8 +2748,8 @@
     "tier": "dead",
     "platform": null,
     "notes": [
-      "products.json: URLError",
-      "home: URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "products.json: HTTPError",
+      "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
   },
