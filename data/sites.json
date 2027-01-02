@@ -1,24 +1,13 @@
 [
   {
-    "domain": "aadima.store",
-    "tier": "1",
-    "platform": "shopify",
-    "notes": [],
-    "sample_products": 5,
-    "sample_variants": 12,
-    "variants_with_compare_at": 0,
-    "sample_title": "Adidas Adilette Aqua Slides",
-    "vertical_hint": "Fashion"
-  },
-  {
     "domain": "aadimanepal.com",
     "tier": "1",
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 12,
+    "sample_variants": 8,
     "variants_with_compare_at": 0,
-    "sample_title": "Adidas Adilette Aqua Slides",
+    "sample_title": "Columbia Trail Traveler™ Crossbody Bag",
     "vertical_hint": "Fashion"
   },
   {
@@ -129,8 +118,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 3,
-    "sample_title": "Torriden Dive In Low Molecular Hyaluronic Acid Serum &#8211; 50ml",
+    "variants_with_compare_at": 4,
+    "sample_title": "Numbuzin-no-9-nad-retinol-volumetox-eye-cream &#8211; 10ml / 20ml",
     "vertical_hint": "Beauty"
   },
   {
@@ -138,10 +127,10 @@
     "tier": "1",
     "platform": "shopify",
     "notes": [],
-    "sample_products": 4,
+    "sample_products": 5,
     "sample_variants": 24,
     "variants_with_compare_at": 0,
-    "sample_title": "SULFUR SLIDES",
+    "sample_title": "ECLIPSE HOODIE",
     "vertical_hint": "Fashion"
   },
   {
@@ -150,9 +139,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 9,
-    "variants_with_compare_at": 9,
-    "sample_title": "BenQ GW2790Q 27-Inch QHD IPS Monitor for Work",
+    "sample_variants": 6,
+    "variants_with_compare_at": 6,
+    "sample_title": "Logitech B100 Wired USB Mouse for Everyday Use",
     "vertical_hint": "Fashion"
   },
   {
@@ -166,8 +155,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "ARCHER F484SK &#8211; Black Chelsea Boots For Men  &#8211; Caliber Shoes Nepal",
+    "variants_with_compare_at": 4,
+    "sample_title": "HAVOC 580SN &#8211; Green Casual Shoe For Men &#8211; Caliber Shoes Nepal",
     "vertical_hint": "Fashion"
   },
   {
@@ -182,7 +171,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Boho Hippie Patchwork Harem Pants – 100% Cotton Handmade Nepal Cargo Trousers",
+    "sample_title": "Handmade Nepalese Mushroom Embroidery Harem Pants – 100% Cotton Hippie Boho Yoga and Festival Pants for Men and Women",
     "vertical_hint": "Fashion"
   },
   {
@@ -443,8 +432,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 0,
-    "sample_title": "Belkin BoostCharge Pro Dual USB-C GaN Wall Charger 65W (PPS Fast Charging | Compact Design | White | WCH013zbWH)",
+    "variants_with_compare_at": 1,
+    "sample_title": "Asus ROG G700TF Gaming Desktop (Intel Core Ultra 7 265KF Series 2 Processor | 16GB RAM | 1TB PCIe NVMe SSD | NVIDIA GeForce RTX 5070 12GB GDDR7 Graphics Card |  Intel B860 Motherboard | 850W 80+ Gold PSU | Liquid Cooling | 3 Years Warranty)",
     "vertical_hint": "Electronics"
   },
   {
@@ -459,7 +448,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 2,
-    "sample_title": "Jiri Nutrition Synergy Protein 2.5kg, Chocolate Flavor",
+    "sample_title": "Jiri Synergy Protein 2.5 kg (2500 g) Chocolate– Whey and Plant Protein Blend",
     "vertical_hint": "Fitness"
   },
   {
@@ -473,8 +462,8 @@
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
-    "variants_with_compare_at": 5,
-    "sample_title": "Jiri Nutrition Synergy Protein",
+    "variants_with_compare_at": 1,
+    "sample_title": "Combo Offer – Plant-based Mass Gainer 1kg Vanilla + Creatine 100g Strawberry Lemonade",
     "vertical_hint": "Fitness"
   },
   {
@@ -553,9 +542,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 157,
-    "variants_with_compare_at": 21,
-    "sample_title": "Heritage Welcome Gift Set",
+    "sample_variants": 161,
+    "variants_with_compare_at": 29,
+    "sample_title": "Eco-Friendly Reusable Menstrual Cloth Pads-Day Pad",
     "vertical_hint": "Fashion"
   },
   {
@@ -720,7 +709,7 @@
     "notes": [
       "products.json: HTTPError"
     ],
-    "final_url": "https://www.mheecha.com/",
+    "final_url": "https://mheecha.com",
     "ldjson_types": [],
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
@@ -771,9 +760,9 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 6,
+    "sample_variants": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Floral Tibetan Incense Stick Gift Box",
+    "sample_title": "Silver Plated Chenrezig Statue with Stone Inlays 6\" H",
     "vertical_hint": "Fashion"
   },
   {
@@ -859,7 +848,7 @@
     "platform": "shopify",
     "notes": [],
     "sample_products": 5,
-    "sample_variants": 19,
+    "sample_variants": 18,
     "variants_with_compare_at": 8,
     "sample_title": "Off-White Tamang Askot Waistcoat for Men",
     "vertical_hint": "Fashion"
@@ -889,7 +878,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 0,
-    "sample_title": "Limitless Tinted Brown Sunglass",
+    "sample_title": "Newmew Silver Blue Sunglass",
     "vertical_hint": "Fashion"
   },
   {
@@ -978,7 +967,7 @@
     "store_api_path": "/wp-json/wc/store/products?per_page=5",
     "sample_products": 5,
     "variants_with_compare_at": 5,
-    "sample_title": "Diamond Round Halo Stud Earrings",
+    "sample_title": "Diamond Delicate Solitaire Nose Pin",
     "vertical_hint": "Fashion"
   },
   {
@@ -1200,10 +1189,10 @@
     "tier": "1",
     "platform": "shopify",
     "notes": [],
-    "sample_products": 2,
-    "sample_variants": 15,
-    "variants_with_compare_at": 15,
-    "sample_title": "Ethnic Style Cushion Soft Bag, Waist Support Backrest Pillow",
+    "sample_products": 5,
+    "sample_variants": 65,
+    "variants_with_compare_at": 65,
+    "sample_title": "STOCK-Men’s Fleece-Lined Winter Casual Button Pants",
     "vertical_hint": "Fashion"
   },
   {
@@ -1259,6 +1248,23 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "alamtech.com.np",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://alamtech.com.np",
+    "ldjson_types": [
+      "Organization",
+      "WebSite"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Electronics"
+  },
+  {
     "domain": "aoneleathercraft.com",
     "tier": "2",
     "platform": null,
@@ -1270,6 +1276,24 @@
     "final_url": "https://aoneleathercraft.com",
     "ldjson_types": [
       "LocalBusiness"
+    ],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
+    "domain": "babyshopnepal.com",
+    "tier": "2",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://www.babyshopnepal.com/",
+    "ldjson_types": [
+      "Organization",
+      "ToyStore",
+      "WebSite"
     ],
     "price_in_html": true,
     "vertical_hint": "Fashion"
@@ -1301,6 +1325,20 @@
     "ldjson_types": [],
     "price_in_html": true,
     "vertical_hint": "Beauty"
+  },
+  {
+    "domain": "choicemandu.com",
+    "tier": "2",
+    "platform": "opencart",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://choicemandu.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
   },
   {
     "domain": "cplanetnp.com",
@@ -1900,6 +1938,20 @@
     "vertical_hint": "Fashion"
   },
   {
+    "domain": "thebuzznepal.com",
+    "tier": "2",
+    "platform": "wordpress",
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: HTTPError"
+    ],
+    "final_url": "https://thebuzznepal.com",
+    "ldjson_types": [],
+    "price_in_html": true,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "thekickersnepal.com",
     "tier": "2",
     "platform": null,
@@ -1986,6 +2038,20 @@
     "vertical_hint": "Fitness"
   },
   {
+    "domain": "aadima.store",
+    "tier": "3",
+    "platform": null,
+    "notes": [
+      "products.json: HTTPError",
+      "wc-store-api: HTTPError",
+      "wc-store-api: JSONDecodeError"
+    ],
+    "final_url": "https://aadima.store",
+    "ldjson_types": [],
+    "price_in_html": false,
+    "vertical_hint": "Fashion"
+  },
+  {
     "domain": "affordablethriftstorenepal.com",
     "tier": "3",
     "platform": "next.js",
@@ -2014,23 +2080,6 @@
     "vertical_hint": "Fashion"
   },
   {
-    "domain": "alamtech.com.np",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://alamtech.com.np",
-    "ldjson_types": [
-      "Organization",
-      "WebSite"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Electronics"
-  },
-  {
     "domain": "aroannepal.com",
     "tier": "3",
     "platform": null,
@@ -2042,23 +2091,6 @@
     "final_url": "https://aroannepal.com",
     "ldjson_types": [
       "Organization"
-    ],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "babyshopnepal.com",
-    "tier": "3",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: JSONDecodeError"
-    ],
-    "final_url": "https://babyshopnepal.com",
-    "ldjson_types": [
-      "WebSite",
-      "organization"
     ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2490,7 +2522,7 @@
     "notes": [
       "products.json: HTTPError",
       "wc-store-api: HTTPError",
-      "wc-store-api: TimeoutError"
+      "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://lacosmeticsnepal.com",
     "ldjson_types": [],
@@ -2607,7 +2639,10 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://www.purnaa.com/",
-    "ldjson_types": [],
+    "ldjson_types": [
+      "LocalBusiness",
+      "WebSite"
+    ],
     "price_in_html": false,
     "vertical_hint": "Fashion"
   },
@@ -2653,20 +2688,6 @@
       "wc-store-api: JSONDecodeError"
     ],
     "final_url": "https://thebrandnepal.com",
-    "ldjson_types": [],
-    "price_in_html": false,
-    "vertical_hint": "Fashion"
-  },
-  {
-    "domain": "thebuzznepal.com",
-    "tier": "3",
-    "platform": "wordpress",
-    "notes": [
-      "products.json: HTTPError",
-      "wc-store-api: HTTPError",
-      "wc-store-api: HTTPError"
-    ],
-    "final_url": "https://thebuzznepal.com",
     "ldjson_types": [],
     "price_in_html": false,
     "vertical_hint": "Fashion"
@@ -2752,16 +2773,6 @@
       "home: HTTPError: HTTP Error 403: Forbidden"
     ],
     "vertical_hint": "Beauty"
-  },
-  {
-    "domain": "choicemandu.com",
-    "tier": "dead",
-    "platform": null,
-    "notes": [
-      "products.json: HTTPError",
-      "home: TimeoutError: The read operation timed out"
-    ],
-    "vertical_hint": "Fashion"
   },
   {
     "domain": "gndgadgets.com",
@@ -2939,7 +2950,7 @@
     "platform": null,
     "notes": [
       "products.json: URLError",
-      "home: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "home: URLError: <urlopen error timed out>"
     ],
     "vertical_hint": "Fashion"
   },
